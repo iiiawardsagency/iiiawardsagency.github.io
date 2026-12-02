@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-01T21:21:09+00:00",
+  "synced_at": "2026-12-02T17:30:36+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -88,19 +88,39 @@
         "平面/品牌識別/藝術"
       ],
       "status": [
-        "已截止"
+        "即將開放"
       ],
-      "year": "2026；下一屆未確認",
-      "stage_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-02-19",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": {
-        "start": "2026-05-08",
+        "start": "2027-05-14",
         "end": null,
         "time_zone": null
       },
       "link": "https://www.red-dot.org/bcd/termine-kosten",
-      "fee": "已截止｜2026 最終：EUR 470／件，未稅；Junior 減10%",
+      "fee": "早鳥：EUR 250／件（未稅）",
       "logo": "logos/245dd57cbe61800d9850c95eac1cd686.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "紅點品牌傳達｜早鳥",
+        "type": "早鳥",
+        "order": 1,
+        "start": {
+          "start": "2027-01-25",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2027-02-19",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "EUR 250／件（未稅）",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe618016ae8bd14e2022d277",
@@ -2115,7 +2135,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-02T15:00:00.000+00:00",
+        "start": "2026-12-30T15:00:00.000+00:00",
         "end": null,
         "time_zone": null
       },
@@ -2125,19 +2145,23 @@
         "time_zone": null
       },
       "link": "https://asiadesignprize.com/rules",
-      "fee": "Standard：公司 USD 280／專業 240／學生 60（入圍另收複審費）",
+      "fee": "Late：公司 USD 320／專業 290／學生 75（入圍另收複審費）",
       "logo": "logos/245dd57cbe61809a8ae8f80fd54feae8.webp",
       "current_stage": {
-        "name": "亞洲設計大獎｜Standard",
-        "type": "一般",
-        "order": 1,
-        "start": null,
-        "deadline": {
-          "start": "2026-12-02T15:00:00.000+00:00",
+        "name": "亞洲設計大獎｜Late",
+        "type": "最終",
+        "order": 2,
+        "start": {
+          "start": "2026-12-03",
           "end": null,
           "time_zone": null
         },
-        "fee": "公司 USD 280／專業 240／學生 60（入圍另收複審費）",
+        "deadline": {
+          "start": "2026-12-30T15:00:00.000+00:00",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "公司 USD 320／專業 290／學生 75（入圍另收複審費）",
         "season": "2027"
       }
     },
