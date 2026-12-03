@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-02T17:30:36+00:00",
+  "synced_at": "2026-12-03T19:35:06+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1677,7 +1677,7 @@
         "type": "早鳥",
         "order": 2,
         "start": {
-          "start": "2026-12-01",
+          "start": "2026-12-02",
           "end": null,
           "time_zone": null
         },
@@ -1965,17 +1965,21 @@
         "活動"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
       "year": "2026 S2",
-      "stage_deadline": null,
+      "stage_deadline": {
+        "start": "2026-12-09",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": {
-        "start": "2026-11-27",
+        "start": "2026-12-09",
         "end": null,
         "time_zone": null
       },
       "link": "https://romedesignawards.com/design-awards.php",
-      "fee": "已截止｜Last Minute：USD 269／件（加類別 209）＋行政費 30",
+      "fee": "Last Minute：USD 269／件（加類別 209）＋行政費 30",
       "logo": "logos/245dd57cbe6180bf84bedf053e0b3cf0.webp",
       "current_stage": {
         "name": "羅馬設計獎｜Last Minute",
@@ -1987,7 +1991,7 @@
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-11-27",
+          "start": "2026-12-09",
           "end": null,
           "time_zone": null
         },
