@@ -126,8 +126,13 @@
   }
   .other-contacts dd a span[aria-hidden] { color: var(--text-accent); }
   .other-contacts dd a:hover { text-decoration: underline; }
-  .other-contacts .contact-text { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
   .other-contacts dd { min-width: 0; overflow-wrap: anywhere; }
+  /* Line QR: computers only (phones use the link). Sits under the Line link. */
+  .other-contacts .line-qr { display: none; }
+  @media (min-width: 769px) and (hover: hover) {
+    .other-contacts .line-qr { display: block; grid-column: 2; margin: 4px 0 12px; }
+    .other-contacts .line-qr img { display: block; width: 120px; height: 120px; border-radius: 8px; }
+  }
 
   /* FORM CARD */
   .form-card { border-radius: var(--radius-card); padding: 48px; scroll-margin-top: 100px; }
@@ -410,7 +415,8 @@
     <section aria-labelledby="other-title">
       <h2 class="side-title" id="other-title">其他聯絡方式</h2>
       <dl class="other-contacts">
-        <dt>Line</dt><dd><span class="contact-text">@iiidesign</span></dd>
+        <dt>Line</dt><dd><a href="https://lin.ee/ZCZ1r6T" target="_blank" rel="noopener">III Awards Agency <span aria-hidden="true">↗</span><span class="visually-hidden">（加入 Line 好友，另開新視窗）</span></a></dd>
+        <dd class="line-qr"><img src="images/line-qr.png" alt="Line 加入好友 QR Code（III Awards Agency）" width="120" height="120" loading="lazy" decoding="async"></dd>
         <dt>Email</dt><dd><a href="mailto:iiidesignstudio.tw@gmail.com">iiidesignstudio.tw@gmail.com <span aria-hidden="true">↗</span></a></dd>
         <dt>Instagram</dt><dd><a href="https://instagram.com/iii.design.studio" target="_blank" rel="noopener">@iii.design.studio <span aria-hidden="true">↗</span><span class="visually-hidden">（另開新視窗）</span></a></dd>
       </dl>
