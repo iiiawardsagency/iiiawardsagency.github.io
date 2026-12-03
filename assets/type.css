@@ -75,7 +75,7 @@
 
 /* Body/M 14 */
 :root .section-aside, :root .svc-desc, :root .cta-sub, :root .privacy-sections p,
-:root .seg [role="radio"], :root .chip span, :root .other-contacts a, :root .other-contacts .contact-text {
+:root .seg [role="radio"], :root .chip span, :root .other-contacts a {
   font-size: 14px; line-height: 1.8; font-weight: 300; letter-spacing: 0;
 }
 
