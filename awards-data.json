@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-03T19:35:06+00:00",
+  "synced_at": "2026-12-04T10:17:28+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1252,17 +1252,17 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-11",
+        "start": "2026-12-12T04:59:00.000+00:00",
         "end": null,
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-02-26",
+        "start": "2027-02-27T04:59:00.000+00:00",
         "end": null,
         "time_zone": null
       },
       "link": "https://awards.azuremagazine.com",
-      "fee": "費用未公布",
+      "fee": "早鳥：USD 260 首件／之後每件 235（A+ 學生 USD 40）",
       "logo": "logos/245dd57cbe618014bc1ec9eb92d7ccdc.webp",
       "current_stage": {
         "name": "AZ Awards｜早鳥",
@@ -1274,11 +1274,11 @@
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-11",
+          "start": "2026-12-12T04:59:00.000+00:00",
           "end": null,
           "time_zone": null
         },
-        "fee": "2027 費用官網未列",
+        "fee": "USD 260 首件／之後每件 235（A+ 學生 USD 40）",
         "season": "2027"
       }
     },
@@ -2018,14 +2018,26 @@
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-05-10",
+        "start": "2027-05-07",
         "end": null,
         "time_zone": null
       },
       "link": "https://architecture-collection.com/houzee-registration/",
-      "fee": "報名中｜2027早鳥：EUR 120／件；追加類別70；學生60／35；個人含23%VAT，公司有效稅號反向課稅同額",
+      "fee": "Early Bird：EUR 120／件（加類別 70）",
       "logo": "logos/245dd57cbe618084a60cc7a1bce04a1a.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "Houzee｜Early Bird",
+        "type": "早鳥",
+        "order": 1,
+        "start": null,
+        "deadline": {
+          "start": "2026-12-04",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "EUR 120／件（加類別 70）",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe6180c7866aec0aa750f490",
