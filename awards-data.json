@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-04T19:44:51+00:00",
+  "synced_at": "2026-12-05T12:07:41+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -594,7 +594,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-04",
+        "start": "2027-01-22",
         "end": null,
         "time_zone": null
       },
@@ -604,19 +604,19 @@
         "time_zone": null
       },
       "link": "https://awards.architizer.com/a/page/about/fees-deadlines",
-      "fee": "Main：USD 325／件（另收 3% 處理費）",
+      "fee": "Final：USD 375／件（另收 3% 處理費）",
       "logo": "logos/245dd57cbe61801ba9ebe6b1d5b42a1b.webp",
       "current_stage": {
-        "name": "Architizer A+｜Main",
-        "type": "一般",
-        "order": 2,
+        "name": "Architizer A+｜Final",
+        "type": "最終",
+        "order": 3,
         "start": null,
         "deadline": {
-          "start": "2026-12-04",
+          "start": "2027-01-22",
           "end": null,
           "time_zone": null
         },
-        "fee": "USD 325／件（另收 3% 處理費）",
+        "fee": "USD 375／件（另收 3% 處理費）",
         "season": "第 15 屆"
       }
     },
@@ -1447,21 +1447,17 @@
         "平面/品牌識別/藝術"
       ],
       "status": [
-        "報名中"
+        "已截止"
       ],
       "year": "2026 S2",
-      "stage_deadline": {
-        "start": "2026-12-04",
-        "end": null,
-        "time_zone": null
-      },
+      "stage_deadline": null,
       "final_deadline": {
         "start": "2026-12-04",
         "end": null,
         "time_zone": null
       },
       "link": "https://thelondondesignawards.com/design-awards.php",
-      "fee": "Last Minute：USD 269／件（加類別 209）＋年度行政費 30",
+      "fee": "已截止｜Last Minute：USD 269／件（加類別 209）＋年度行政費 30",
       "logo": "logos/245dd57cbe6180ce8f49ecac2383e4c8.webp",
       "current_stage": {
         "name": "倫敦設計獎｜Last Minute",
@@ -2013,7 +2009,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-04",
+        "start": "2027-01-19",
         "end": null,
         "time_zone": null
       },
@@ -2023,19 +2019,19 @@
         "time_zone": null
       },
       "link": "https://architecture-collection.com/houzee-registration/",
-      "fee": "Early Bird：EUR 120／件（加類別 70）",
+      "fee": "Advance：EUR 140／件（加類別 80）",
       "logo": "logos/245dd57cbe618084a60cc7a1bce04a1a.webp",
       "current_stage": {
-        "name": "Houzee｜Early Bird",
+        "name": "Houzee｜Advance",
         "type": "早鳥",
-        "order": 1,
+        "order": 2,
         "start": null,
         "deadline": {
-          "start": "2026-12-04",
+          "start": "2027-01-19",
           "end": null,
           "time_zone": null
         },
-        "fee": "EUR 120／件（加類別 70）",
+        "fee": "EUR 140／件（加類別 80）",
         "season": "2027"
       }
     },
