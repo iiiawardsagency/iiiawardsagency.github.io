@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-05T12:07:41+00:00",
+  "synced_at": "2026-12-08T15:35:39+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1399,19 +1399,39 @@
         "包裝"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026",
-      "stage_deadline": null,
-      "final_deadline": {
-        "start": "2026-03-26",
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2026-12-09",
         "end": null,
         "time_zone": null
       },
-      "link": "https://www.dandad.org/en/d-ad-awards-pencil-winners/",
-      "fee": "已截止｜2026最終標準：空間／數位體驗 GBP 280；產品160；平面／包裝單件160、系列280；品牌識別單件290、系列500；未稅；自由工作者／少於10人公司申請優惠碼減30%",
+      "final_deadline": {
+        "start": "2027-04-07",
+        "end": null,
+        "time_zone": null
+      },
+      "link": "https://www.dandad.org/awards/d-ad-awards/terms-and-conditions",
+      "fee": "七折（30% 折扣）：USD｜新品牌識別／品牌識別更新：單件 358、系列 616；空間設計／數位體驗 347；其他依類別",
       "logo": "logos/245dd57cbe6180878cd8fb43a6bee700.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "D&AD｜七折（30% 折扣）",
+        "type": "超早鳥",
+        "order": 1,
+        "start": {
+          "start": "2026-11-04",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-12-09",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "USD｜新品牌識別／品牌識別更新：單件 358、系列 616；空間設計／數位體驗 347；其他依類別",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe6180a5bfccdebeb217de53",
@@ -2604,17 +2624,21 @@
         "包裝"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026 S2",
-      "stage_deadline": null,
-      "final_deadline": {
-        "start": "2026-10-21",
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2026-12-09",
         "end": null,
         "time_zone": null
       },
-      "link": "https://nydesignawards.com/product-design-awards.php",
-      "fee": "已截止｜2026第二季 最終：USD 269／件；追加類別209；另行政費30／年度"
+      "final_deadline": {
+        "start": "2027-03-20",
+        "end": null,
+        "time_zone": null
+      },
+      "link": "https://nydesignawards.com/awards",
+      "fee": "早鳥：USD 219／件；同送加類別 159；另每參賽者年行政費 30（首件合計 249）"
     },
     {
       "notion_id": "24fdd57cbe6180469f96db92a3ca455f",
@@ -2796,17 +2820,21 @@
         "設計"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026",
-      "stage_deadline": null,
-      "final_deadline": {
-        "start": "2026-11-26",
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2026-12-10",
         "end": null,
         "time_zone": null
       },
-      "link": "https://www.wanawards.com",
-      "fee": "已截止｜最終：GBP 725／件＋VAT"
+      "final_deadline": {
+        "start": "2026-12-10",
+        "end": null,
+        "time_zone": null
+      },
+      "link": "https://www.wanawards.com/",
+      "fee": "最終延長：GBP 725／件（官網未說明 VAT）"
     },
     {
       "notion_id": "245dd57cbe6180dba84dcbf390ee91c2",
