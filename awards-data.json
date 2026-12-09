@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-08T15:35:39+00:00",
+  "synced_at": "2026-12-09T14:59:11+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1403,7 +1403,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-09",
+        "start": "2026-12-09T23:59:00.000+00:00",
         "end": null,
         "time_zone": null
       },
@@ -1425,7 +1425,7 @@
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-09",
+          "start": "2026-12-09T23:59:00.000+00:00",
           "end": null,
           "time_zone": null
         },
