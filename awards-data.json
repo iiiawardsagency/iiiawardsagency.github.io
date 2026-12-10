@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-10T05:44:54+00:00",
+  "synced_at": "2026-12-10T22:57:14+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -670,7 +670,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-09",
+        "start": "2027-01-20",
         "end": null,
         "time_zone": null
       },
@@ -680,23 +680,23 @@
         "time_zone": null
       },
       "link": "https://nyarchitectureawards.com/design-awards.php",
-      "fee": "早鳥：專業 USD 219（加類別 159）＋年度行政費 USD 30",
+      "fee": "一般：專業 USD 229（加類別 169）＋年度行政費 USD 30",
       "logo": "logos/245dd57cbe6180abba60c93292deedcc.webp",
       "current_stage": {
-        "name": "NY 建築室內｜早鳥",
-        "type": "早鳥",
-        "order": 1,
+        "name": "NY 建築室內｜一般",
+        "type": "一般",
+        "order": 2,
         "start": {
-          "start": "2026-11-06",
+          "start": "2026-12-10",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-09",
+          "start": "2027-01-20",
           "end": null,
           "time_zone": null
         },
-        "fee": "專業 USD 219（加類別 159）＋年度行政費 USD 30",
+        "fee": "專業 USD 229（加類別 169）＋年度行政費 USD 30",
         "season": "2027"
       }
     },
@@ -1116,7 +1116,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-09",
+        "start": "2027-01-20",
         "end": null,
         "time_zone": null
       },
@@ -1126,23 +1126,23 @@
         "time_zone": null
       },
       "link": "https://titaninnovationawards.com/innovation-awards.php",
-      "fee": "早鳥：一般類 USD 305（加類別 215）；行銷／設計類 USD 219（加類別 179）＋年度行政費 USD 30",
+      "fee": "一般：一般類 USD 365（加類別 275）；行銷／設計類 USD 229（加類別 189）＋年度行政費 USD 30",
       "logo": "logos/245dd57cbe6180a083adfaa51d420e09.webp",
       "current_stage": {
-        "name": "TITAN 創新｜早鳥",
-        "type": "早鳥",
-        "order": 1,
+        "name": "TITAN 創新｜一般",
+        "type": "一般",
+        "order": 2,
         "start": {
-          "start": "2026-11-06",
+          "start": "2026-12-10",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-09",
+          "start": "2027-01-20",
           "end": null,
           "time_zone": null
         },
-        "fee": "一般類 USD 305（加類別 215）；行銷／設計類 USD 219（加類別 179）＋年度行政費 USD 30",
+        "fee": "一般類 USD 365（加類別 275）；行銷／設計類 USD 229（加類別 189）＋年度行政費 USD 30",
         "season": "2027"
       }
     },
@@ -1158,7 +1158,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-09",
+        "start": "2027-01-20",
         "end": null,
         "time_zone": null
       },
@@ -1168,23 +1168,23 @@
         "time_zone": null
       },
       "link": "https://thepropertyawards.com/property-awards.php",
-      "fee": "早鳥：設計／房地產類 USD 219（加類別 159）；物業開發類 USD 260（加類別 220）＋行政費 USD 30／人",
+      "fee": "一般：設計／房地產類 USD 229（加類別 169）；物業開發類 USD 280（加類別 240）＋行政費 USD 30／人",
       "logo": "logos/245dd57cbe618079962bcdd43297e7b6.webp",
       "current_stage": {
-        "name": "TITAN 地產｜早鳥",
-        "type": "早鳥",
-        "order": 1,
+        "name": "TITAN 地產｜一般",
+        "type": "一般",
+        "order": 2,
         "start": {
-          "start": "2026-11-06",
+          "start": "2026-12-10",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-09",
+          "start": "2027-01-20",
           "end": null,
           "time_zone": null
         },
-        "fee": "設計／房地產類 USD 219（加類別 159）；物業開發類 USD 260（加類別 220）＋行政費 USD 30／人",
+        "fee": "設計／房地產類 USD 229（加類別 169）；物業開發類 USD 280（加類別 240）＋行政費 USD 30／人",
         "season": "2027"
       }
     },
@@ -1981,21 +1981,17 @@
         "活動"
       ],
       "status": [
-        "報名中"
+        "已截止"
       ],
       "year": "2026 S2",
-      "stage_deadline": {
-        "start": "2026-12-09",
-        "end": null,
-        "time_zone": null
-      },
+      "stage_deadline": null,
       "final_deadline": {
         "start": "2026-12-09",
         "end": null,
         "time_zone": null
       },
       "link": "https://romedesignawards.com/design-awards.php",
-      "fee": "Last Minute：USD 269／件（加類別 209）＋行政費 30",
+      "fee": "已截止｜Last Minute：USD 269／件（加類別 209）＋行政費 30",
       "logo": "logos/245dd57cbe6180bf84bedf053e0b3cf0.webp",
       "current_stage": {
         "name": "羅馬設計獎｜Last Minute",
@@ -2628,7 +2624,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-09",
+        "start": "2027-01-20",
         "end": null,
         "time_zone": null
       },
@@ -2638,7 +2634,7 @@
         "time_zone": null
       },
       "link": "https://nydesignawards.com/awards",
-      "fee": "早鳥：USD 219／件；同送加類別 159；另每參賽者年行政費 30（首件合計 249）"
+      "fee": "一般：USD 229／件；同送加類別 169；另每參賽者年行政費 30（首件合計 259）"
     },
     {
       "notion_id": "24fdd57cbe6180469f96db92a3ca455f",
