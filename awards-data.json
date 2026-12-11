@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-10T22:57:14+00:00",
+  "synced_at": "2026-12-11T12:04:32+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1052,7 +1052,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-10",
+        "start": "2027-01-21",
         "end": null,
         "time_zone": null
       },
@@ -1062,19 +1062,23 @@
         "time_zone": null
       },
       "link": "https://iluxuryawards.com/iluxury-awards.php",
-      "fee": "早鳥：USD 400／件（加類別 300）",
+      "fee": "一般：USD 450／件（加類別 350）",
       "logo": "logos/245dd57cbe61803e802fe2b4e18f2f27.webp",
       "current_stage": {
-        "name": "iLuxury｜早鳥",
-        "type": "早鳥",
-        "order": 1,
-        "start": null,
-        "deadline": {
-          "start": "2026-12-10",
+        "name": "iLuxury｜一般",
+        "type": "一般",
+        "order": 2,
+        "start": {
+          "start": "2026-12-11",
           "end": null,
           "time_zone": null
         },
-        "fee": "USD 400／件（加類別 300）",
+        "deadline": {
+          "start": "2027-01-21",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "USD 450／件（加類別 350）",
         "season": "2027"
       }
     },
@@ -2816,21 +2820,17 @@
         "設計"
       ],
       "status": [
-        "報名中"
+        "已截止"
       ],
       "year": "2027",
-      "stage_deadline": {
-        "start": "2026-12-10",
-        "end": null,
-        "time_zone": null
-      },
+      "stage_deadline": null,
       "final_deadline": {
         "start": "2026-12-10",
         "end": null,
         "time_zone": null
       },
       "link": "https://www.wanawards.com/",
-      "fee": "最終延長：GBP 725／件未稅，官方報名頁標示另加 20% VAT（若按該稅率收取，合計 GBP 870；台灣帳單適用情況未核實）"
+      "fee": "已截止｜最終延長：GBP 725／件未稅，官方報名頁標示另加 20% VAT（若按該稅率收取，合計 GBP 870；台灣帳單適用情況未核實）"
     },
     {
       "notion_id": "245dd57cbe6180dba84dcbf390ee91c2",
