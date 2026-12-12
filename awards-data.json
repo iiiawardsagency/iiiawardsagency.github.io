@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-12T05:55:47+00:00",
+  "synced_at": "2026-12-12T22:21:23+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -46,7 +46,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-11",
+        "start": "2027-01-15",
         "end": null,
         "time_zone": null
       },
@@ -56,23 +56,23 @@
         "time_zone": null
       },
       "link": "https://www.red-dot.org/pd",
-      "fee": "一般：EUR 725／件（未稅）",
+      "fee": "Latecomer：EUR 935／件（未稅）",
       "logo": "logos/245dd57cbe6180a4b7bdf9c07b6ddc92.webp",
       "current_stage": {
-        "name": "紅點產品｜一般",
-        "type": "一般",
-        "order": 2,
+        "name": "紅點產品｜Latecomer",
+        "type": "最終",
+        "order": 3,
         "start": {
-          "start": "2026-10-10",
+          "start": "2026-12-12",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-11",
+          "start": "2027-01-15",
           "end": null,
           "time_zone": null
         },
-        "fee": "EUR 725／件（未稅）",
+        "fee": "EUR 935／件（未稅）",
         "season": "2027"
       }
     },
@@ -965,7 +965,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-11",
+        "start": "2027-01-22",
         "end": null,
         "time_zone": null
       },
@@ -975,19 +975,19 @@
         "time_zone": null
       },
       "link": "https://oneshow.org",
-      "fee": "Advance：單件 USD 650（系列 825）；設計與品牌類 單件 USD 500（系列 675）；刷卡另收 3%",
+      "fee": "Early：單件 USD 700（系列 875）；設計與品牌類 單件 USD 550（系列 725）；刷卡另收 3%",
       "logo": "logos/245dd57cbe61809d9534d52c59e3e67e.svg",
       "current_stage": {
-        "name": "One Show｜Advance",
-        "type": "超早鳥",
-        "order": 1,
+        "name": "One Show｜Early",
+        "type": "早鳥",
+        "order": 2,
         "start": null,
         "deadline": {
-          "start": "2026-12-11",
+          "start": "2027-01-22",
           "end": null,
           "time_zone": null
         },
-        "fee": "單件 USD 650（系列 825）；設計與品牌類 單件 USD 500（系列 675）；刷卡另收 3%",
+        "fee": "單件 USD 700（系列 875）；設計與品牌類 單件 USD 550（系列 725）；刷卡另收 3%",
         "season": "2027"
       }
     },
