@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-11T12:04:32+00:00",
+  "synced_at": "2026-12-12T05:55:47+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1256,7 +1256,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-12T04:59:00.000+00:00",
+        "start": "2027-02-27T04:59:00.000+00:00",
         "end": null,
         "time_zone": null
       },
@@ -1266,23 +1266,23 @@
         "time_zone": null
       },
       "link": "https://awards.azuremagazine.com",
-      "fee": "早鳥：USD 260 首件／之後每件 235（A+ 學生 USD 40）",
+      "fee": "一般：USD 285 首件／之後每件 250（A+ 學生 USD 50）",
       "logo": "logos/245dd57cbe618014bc1ec9eb92d7ccdc.webp",
       "current_stage": {
-        "name": "AZ Awards｜早鳥",
-        "type": "早鳥",
-        "order": 1,
+        "name": "AZ Awards｜一般",
+        "type": "一般",
+        "order": 2,
         "start": {
-          "start": "2026-11-09",
+          "start": "2026-12-12",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-12T04:59:00.000+00:00",
+          "start": "2027-02-27T04:59:00.000+00:00",
           "end": null,
           "time_zone": null
         },
-        "fee": "USD 260 首件／之後每件 235（A+ 學生 USD 40）",
+        "fee": "USD 285 首件／之後每件 250（A+ 學生 USD 50）",
         "season": "2027"
       }
     },
