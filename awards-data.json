@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-12T22:21:23+00:00",
+  "synced_at": "2026-12-13T10:01:23+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1985,34 +1985,38 @@
         "活動"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026 S2",
-      "stage_deadline": null,
+      "year": "2027 S1",
+      "stage_deadline": {
+        "start": "2027-01-29",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": {
-        "start": "2026-12-09",
+        "start": "2027-04-29",
         "end": null,
         "time_zone": null
       },
       "link": "https://romedesignawards.com/design-awards.php",
-      "fee": "已截止｜Last Minute：USD 269／件（加類別 209）＋行政費 30",
+      "fee": "早鳥：USD 219／件（加類別 159）＋每位參賽者行政費 30",
       "logo": "logos/245dd57cbe6180bf84bedf053e0b3cf0.webp",
       "current_stage": {
-        "name": "羅馬設計獎｜Last Minute",
-        "type": "其他",
-        "order": 4,
+        "name": "羅馬設計獎｜早鳥",
+        "type": "早鳥",
+        "order": 1,
         "start": {
-          "start": "2026-10-30",
+          "start": "2026-12-11",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-09",
+          "start": "2027-01-29",
           "end": null,
           "time_zone": null
         },
-        "fee": "USD 269／件（加類別 209）＋行政費 30",
-        "season": "2026 S2"
+        "fee": "USD 219／件（加類別 159）＋每位參賽者行政費 30",
+        "season": "2027 S1"
       }
     },
     {
@@ -2975,6 +2979,7 @@
     "英國亞洲酒店設計大獎：沒有任何截止日",
     "英國國際房地產大獎：沒有任何截止日",
     "英國國際房地產大獎：狀態為報名中，但當前階段截止日空白",
-    "新加坡全球建築設計獎：狀態為報名中，但當前階段截止日 2026/11/18 已過"
+    "新加坡全球建築設計獎：狀態為報名中，但當前階段截止日 2026/11/18 已過",
+    "義大利Rome Design Awards 羅馬設計獎：階段「順序」和截止日先後不一致（依截止日為 一般、最終、最終延長、Last Minute、早鳥、一般、最終、最終延長）"
   ]
 }
