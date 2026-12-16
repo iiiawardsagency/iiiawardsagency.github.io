@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-13T10:01:23+00:00",
+  "synced_at": "2026-12-16T18:01:45+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1514,21 +1514,17 @@
         "產品"
       ],
       "status": [
-        "報名中"
+        "已截止"
       ],
       "year": "2026",
-      "stage_deadline": {
-        "start": "2026-12-15",
-        "end": null,
-        "time_zone": null
-      },
+      "stage_deadline": null,
       "final_deadline": {
         "start": "2026-12-15",
         "end": null,
         "time_zone": null
       },
       "link": "https://licc.uk/",
-      "fee": "Extended Final：建築／室內／產品 專業 EUR 100；藝術／攝影／平面 專業 70",
+      "fee": "已截止｜Extended Final：建築／室內／產品 專業 EUR 100；藝術／攝影／平面 專業 70",
       "logo": "logos/245dd57cbe6180eda20ae3723fb3b613.webp",
       "current_stage": {
         "name": "LICC｜Extended Final",
