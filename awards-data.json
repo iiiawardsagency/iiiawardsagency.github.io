@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-17T06:07:07+00:00",
+  "synced_at": "2026-12-18T16:19:46+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -505,7 +505,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-17",
+        "start": "2027-01-14",
         "end": null,
         "time_zone": null
       },
@@ -515,23 +515,23 @@
         "time_zone": null
       },
       "link": "https://design.museaward.com/",
-      "fee": "一般：USD 229／件（加類別 169）＋行政費 USD 30／人",
+      "fee": "最終：USD 249／件（加類別 189）＋行政費 USD 30／人",
       "logo": "logos/245dd57cbe6180459990df36c435d4c1.webp",
       "current_stage": {
-        "name": "MUSE 設計獎｜一般",
-        "type": "一般",
-        "order": 2,
+        "name": "MUSE 設計獎｜最終",
+        "type": "最終",
+        "order": 3,
         "start": {
-          "start": "2026-11-20",
+          "start": "2026-12-18",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-17",
+          "start": "2027-01-14",
           "end": null,
           "time_zone": null
         },
-        "fee": "USD 229／件（加類別 169）＋行政費 USD 30／人",
+        "fee": "USD 249／件（加類別 189）＋行政費 USD 30／人",
         "season": "2027"
       }
     },
@@ -2559,7 +2559,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-17",
+        "start": "2027-01-14",
         "end": null,
         "time_zone": null
       },
@@ -2569,7 +2569,7 @@
         "time_zone": null
       },
       "link": "https://museeventawards.com/categories",
-      "fee": "一般：USD 295／首件（加類別 245）＋行政費 USD 30"
+      "fee": "最終：USD 345／首件（加類別 295）＋行政費 USD 30"
     },
     {
       "notion_id": "245dd57cbe6180f2ae56d3d489a0d1a6",
@@ -2663,7 +2663,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-17",
+        "start": "2027-01-14",
         "end": null,
         "time_zone": null
       },
@@ -2673,7 +2673,7 @@
         "time_zone": null
       },
       "link": "https://museaward.com/advertising-awards.php",
-      "fee": "一般：單件 USD 145（加類別 110）／系列 USD 210（加類別 170）＋行政費 USD 30／人"
+      "fee": "最終：單件 USD 165（加類別 120）／系列 USD 220（加類別 180）＋行政費 USD 30／人"
     },
     {
       "notion_id": "245dd57cbe6180fba7ccfebd655c80e7",
