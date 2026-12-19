@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-18T16:19:46+00:00",
+  "synced_at": "2026-12-19T13:19:11+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1323,7 +1323,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-18",
+        "start": "2027-02-19",
         "end": null,
         "time_zone": null
       },
@@ -1333,19 +1333,19 @@
         "time_zone": null
       },
       "link": "https://dna.paris/information/",
-      "fee": "早鳥：建築／室內／景觀／產品 EUR 280；平面 80（基價減 20%）",
+      "fee": "延長早鳥：建築／室內／景觀／產品 EUR 315；平面 90（基價減 10%）",
       "logo": "logos/245dd57cbe6180ba8f5bcf02583d9eaf.webp",
       "current_stage": {
-        "name": "DNA 巴黎｜早鳥",
+        "name": "DNA 巴黎｜延長早鳥",
         "type": "早鳥",
-        "order": 1,
+        "order": 2,
         "start": null,
         "deadline": {
-          "start": "2026-12-18",
+          "start": "2027-02-19",
           "end": null,
           "time_zone": null
         },
-        "fee": "建築／室內／景觀／產品 EUR 280；平面 80（基價減 20%）",
+        "fee": "建築／室內／景觀／產品 EUR 315；平面 90（基價減 10%）",
         "season": "2027"
       }
     },
@@ -2404,7 +2404,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-18",
+        "start": "2027-01-29",
         "end": null,
         "time_zone": null
       },
@@ -2414,7 +2414,7 @@
         "time_zone": null
       },
       "link": "https://ad-c.org",
-      "fee": "Advance：USD 170／件（加類別 110）"
+      "fee": "Standard：USD 200／件（加類別 130）"
     },
     {
       "notion_id": "245dd57cbe6180a7bc90f61549e78c65",
