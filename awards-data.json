@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-21T09:10:30+00:00",
+  "synced_at": "2026-12-21T19:07:12+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1869,21 +1869,17 @@
         "設計"
       ],
       "status": [
-        "報名中"
+        "已截止"
       ],
       "year": "2026",
-      "stage_deadline": {
-        "start": "2026-12-20",
-        "end": null,
-        "time_zone": null
-      },
+      "stage_deadline": null,
       "final_deadline": {
         "start": "2026-12-20",
         "end": null,
         "time_zone": null
       },
       "link": "https://livawards.com/faqs/",
-      "fee": "Final：專業 CHF 264（基價 240 加 10%，含 VAT）",
+      "fee": "已截止｜Final：專業 CHF 264（基價 240 加 10%，含 VAT）",
       "logo": "logos/245dd57cbe61800e9ea8fbe8ae81dfcd.webp",
       "current_stage": {
         "name": "LIV｜Final",
