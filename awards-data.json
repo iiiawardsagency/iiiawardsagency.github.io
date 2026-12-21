@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-19T13:19:11+00:00",
+  "synced_at": "2026-12-21T09:10:30+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1471,34 +1471,38 @@
         "平面/品牌識別/藝術"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026 S2",
-      "stage_deadline": null,
-      "final_deadline": {
-        "start": "2026-12-04",
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-01-28",
         "end": null,
         "time_zone": null
       },
-      "link": "https://thelondondesignawards.com/design-awards.php",
-      "fee": "已截止｜Last Minute：USD 269／件（加類別 209）＋年度行政費 30",
+      "final_deadline": {
+        "start": "2027-05-13",
+        "end": null,
+        "time_zone": null
+      },
+      "link": "https://thelondondesignawards.com/awards",
+      "fee": "早鳥：USD 219／件（同件加類別 159）＋年度行政費 USD 30／參賽者",
       "logo": "logos/245dd57cbe6180ce8f49ecac2383e4c8.webp",
       "current_stage": {
-        "name": "倫敦設計獎｜Last Minute",
-        "type": "其他",
-        "order": 4,
+        "name": "倫敦設計獎｜早鳥",
+        "type": "早鳥",
+        "order": 5,
         "start": {
-          "start": "2026-11-07",
+          "start": "2026-12-18",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-04",
+          "start": "2027-01-28",
           "end": null,
           "time_zone": null
         },
-        "fee": "USD 269／件（加類別 209）＋年度行政費 30",
-        "season": "2026 S2"
+        "fee": "USD 219／件（同件加類別 159）＋年度行政費 USD 30／參賽者",
+        "season": "2027"
       }
     },
     {
