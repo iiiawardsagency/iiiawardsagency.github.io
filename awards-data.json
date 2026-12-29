@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-25T14:04:49+00:00",
+  "synced_at": "2026-12-29T21:15:52+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -711,30 +711,34 @@
         "傳達"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026",
-      "stage_deadline": null,
+      "year": "2027 S1",
+      "stage_deadline": {
+        "start": "2027-02-28",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": {
-        "start": "2026-11-25",
+        "start": "2027-05-25",
         "end": null,
         "time_zone": null
       },
       "link": "https://www.undesignawards.com/about/index.html",
-      "fee": "已截止｜Extended Final：專業 USD 299；學生 99",
+      "fee": "早鳥：專業 USD 239；學生 59",
       "logo": "logos/253dd57cbe6180dab2f3dc348d56be6c.webp",
       "current_stage": {
-        "name": "un Design｜Extended Final",
-        "type": "延長",
-        "order": 4,
+        "name": "un Design｜早鳥",
+        "type": "早鳥",
+        "order": 5,
         "start": null,
         "deadline": {
-          "start": "2026-11-25",
+          "start": "2027-02-28",
           "end": null,
           "time_zone": null
         },
-        "fee": "專業 USD 299；學生 99",
-        "season": "2026"
+        "fee": "專業 USD 239；學生 59",
+        "season": "2027 S1"
       }
     },
     {
@@ -2142,19 +2146,39 @@
         "包裝"
       ],
       "status": [
-        "已截止"
+        "即將開放"
       ],
-      "year": "2026；下一屆未確認",
-      "stage_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-04-29T23:00:00.000+08:00",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": {
-        "start": "2026-06-30",
+        "start": "2027-06-30T23:00:00.000+08:00",
         "end": null,
         "time_zone": null
       },
       "link": "https://kdesignaward.com/rules_en",
-      "fee": "已截止｜2026 最終：USD 360（公司）／325（專業）／85（學生）；入圍另700／650／190",
+      "fee": "Early：USD 280（公司）／245（非商業專業）／免費（學生）；入圍複審另 700／650／190",
       "logo": "logos/245dd57cbe61805d8d62c017a5e844bd.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "K-Design｜Early",
+        "type": "早鳥",
+        "order": 1,
+        "start": {
+          "start": "2027-04-01",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2027-04-29T23:00:00.000+08:00",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "USD 280（公司）／245（非商業專業）／免費（學生）；入圍複審另 700／650／190",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe61809a8ae8f80fd54feae8",
