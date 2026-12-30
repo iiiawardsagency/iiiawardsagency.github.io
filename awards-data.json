@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-30T09:26:51+00:00",
+  "synced_at": "2026-12-30T17:42:54+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -2239,21 +2239,17 @@
         "傳達"
       ],
       "status": [
-        "報名中"
+        "已截止"
       ],
       "year": "2027",
-      "stage_deadline": {
-        "start": "2026-12-30T15:00:00.000+00:00",
-        "end": null,
-        "time_zone": null
-      },
+      "stage_deadline": null,
       "final_deadline": {
         "start": "2026-12-30T15:00:00.000+00:00",
         "end": null,
         "time_zone": null
       },
       "link": "https://asiadesignprize.com/rules",
-      "fee": "Late：公司 USD 320／專業 290／學生 75（入圍另收複審費）",
+      "fee": "已截止｜Late：公司 USD 320／專業 290／學生 75（入圍另收複審費）",
       "logo": "logos/245dd57cbe61809a8ae8f80fd54feae8.webp",
       "current_stage": {
         "name": "亞洲設計大獎｜Late",
