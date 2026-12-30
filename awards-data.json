@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-29T21:15:52+00:00",
+  "synced_at": "2026-12-30T09:26:51+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -282,8 +282,8 @@
         "end": null,
         "time_zone": null
       },
-      "link": "https://thetokyodesignawards.com/design-awards.php",
-      "fee": "一般：專業 USD 229／件（加類別 169）；個人成就 USD 365／件（加類別 275）",
+      "link": "https://www.thetokyodesignawards.com/design-awards.php",
+      "fee": "一般：專業 USD 229／件（加類別 169）；個人成就 USD 365／件（加類別 275）＋年度行政費 USD 30／人",
       "logo": "logos/32edd57cbe618104a442da7a72a53809.webp",
       "current_stage": {
         "name": "東京設計大獎｜一般",
@@ -299,7 +299,7 @@
           "end": null,
           "time_zone": null
         },
-        "fee": "專業 USD 229／件（加類別 169）；個人成就 USD 365／件（加類別 275）",
+        "fee": "專業 USD 229／件（加類別 169）；個人成就 USD 365／件（加類別 275）＋年度行政費 USD 30／人",
         "season": "2027"
       }
     },
@@ -372,7 +372,7 @@
         "end": null,
         "time_zone": null
       },
-      "link": "https://www.skydesignawards.com/2025-submission-guideline-english",
+      "link": "https://www.skydesignawards.com/2027-submission-guidelines",
       "fee": "一般：USD 420／件",
       "logo": "logos/245dd57cbe6180a29028e0ed302f7031.webp",
       "current_stage": {
@@ -514,7 +514,7 @@
         "end": null,
         "time_zone": null
       },
-      "link": "https://design.museaward.com/",
+      "link": "https://design.museaward.com/awards.php",
       "fee": "最終：USD 249／件（加類別 189）＋行政費 USD 30／人",
       "logo": "logos/245dd57cbe6180459990df36c435d4c1.webp",
       "current_stage": {
@@ -679,8 +679,8 @@
         "end": null,
         "time_zone": null
       },
-      "link": "https://nyarchitectureawards.com/design-awards.php",
-      "fee": "一般：專業 USD 229（加類別 169）＋年度行政費 USD 30",
+      "link": "https://www.nyarchitectureawards.com/design-awards.php",
+      "fee": "一般：專業 USD 229（加類別 169）；學生 USD 70（加類別 60）＋年度行政費 USD 30",
       "logo": "logos/245dd57cbe6180abba60c93292deedcc.webp",
       "current_stage": {
         "name": "NY 建築室內｜一般",
@@ -696,7 +696,7 @@
           "end": null,
           "time_zone": null
         },
-        "fee": "專業 USD 229（加類別 169）＋年度行政費 USD 30",
+        "fee": "專業 USD 229（加類別 169）；學生 USD 70（加類別 60）＋年度行政費 USD 30",
         "season": "2027"
       }
     },
@@ -1003,19 +1003,35 @@
         "室內/建築"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026；下一屆未確認",
-      "stage_deadline": null,
-      "final_deadline": {
-        "start": "2026-01-23T23:59:00.000-05:00",
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-02-23T04:59:00.000+00:00",
         "end": null,
         "time_zone": null
       },
-      "link": "https://shopassociation.org/",
-      "fee": "已截止｜2026最終：USD 509／件（會員）；665／件（非會員）；Element加選130／項",
+      "final_deadline": {
+        "start": "2027-02-23T04:59:00.000+00:00",
+        "end": null,
+        "time_zone": null
+      },
+      "link": "https://shopassociation.org/shop-design-awards/",
+      "fee": "最終：會員 USD 509；非會員 665；Element加選130／項",
       "logo": "logos/245dd57cbe6180f792bbe49143be005c.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "SHOP! Design｜最終",
+        "type": "最終",
+        "order": 1,
+        "start": null,
+        "deadline": {
+          "start": "2027-02-23T04:59:00.000+00:00",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "會員 USD 509；非會員 665；Element加選130／項",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe6180b584ddcfe0b501c0bc",
@@ -1065,7 +1081,7 @@
         "end": null,
         "time_zone": null
       },
-      "link": "https://iluxuryawards.com/iluxury-awards.php",
+      "link": "https://iluxuryawards.com/international-luxury-awards.php",
       "fee": "一般：USD 450／件（加類別 350）",
       "logo": "logos/245dd57cbe61803e802fe2b4e18f2f27.webp",
       "current_stage": {
@@ -1097,19 +1113,35 @@
         "包裝"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "依競賽：Interactive 2027等",
-      "stage_deadline": null,
-      "final_deadline": {
-        "start": "2026-10-23T23:59:00.000-08:00",
+      "year": "2027 Illustration",
+      "stage_deadline": {
+        "start": "2027-01-08",
         "end": null,
         "time_zone": null
       },
-      "link": "https://www.commarts.com/competition/2027-interactive",
-      "fee": "已截止｜2027互動類最終：URL USD 110／影片135；學生URL40／影片55（均含逾期費10）",
+      "final_deadline": {
+        "start": "2027-01-22",
+        "end": null,
+        "time_zone": null
+      },
+      "link": "https://www.commarts.com/competition/2027-illustration",
+      "fee": "一般：USD 單件40／系列80；動畫90／180；學生JPG20／40、影片45／90",
       "logo": "logos/245dd57cbe6180fdb4f1e9fe21a254c8.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "CA 插畫｜一般",
+        "type": "一般",
+        "order": 1,
+        "start": null,
+        "deadline": {
+          "start": "2027-01-08",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "USD 單件40／系列80；動畫90／180；學生JPG20／40、影片45／90",
+        "season": "2027 Illustration"
+      }
     },
     {
       "notion_id": "245dd57cbe6180a083adfaa51d420e09",
@@ -1175,8 +1207,8 @@
         "end": null,
         "time_zone": null
       },
-      "link": "https://thepropertyawards.com/property-awards.php",
-      "fee": "一般：設計／房地產類 USD 229（加類別 169）；物業開發類 USD 280（加類別 240）＋行政費 USD 30／人",
+      "link": "https://www.thepropertyawards.com/property-awards.php",
+      "fee": "一般：設計／房地產類 USD 229（加類別 169）；物業開發類 USD 280（加類別 240）；行銷單件 USD 145（加110）／系列 210（加170）＋行政費 USD 30／人",
       "logo": "logos/245dd57cbe618079962bcdd43297e7b6.webp",
       "current_stage": {
         "name": "TITAN 地產｜一般",
@@ -1192,7 +1224,7 @@
           "end": null,
           "time_zone": null
         },
-        "fee": "設計／房地產類 USD 229（加類別 169）；物業開發類 USD 280（加類別 240）＋行政費 USD 30／人",
+        "fee": "設計／房地產類 USD 229（加類別 169）；物業開發類 USD 280（加類別 240）；行銷單件 USD 145（加110）／系列 210（加170）＋行政費 USD 30／人",
         "season": "2027"
       }
     },
@@ -1232,7 +1264,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-03",
+        "start": "2027-01-06",
         "end": null,
         "time_zone": null
       },
@@ -1242,9 +1274,25 @@
         "time_zone": null
       },
       "link": "https://noblehotelawards.com/hotel-awards.php",
-      "fee": "報名中｜2027早鳥：飯店設計 USD 219／飯店450／領導類305；追加類別159／250／215；另行政費30／年度",
+      "fee": "一般：酒店/度假村/餐廳/SPA USD 550（追加350）；空間設計 229（追加169）；領導 365（追加275）＋年度行政費30",
       "logo": "logos/250dd57cbe6180c6bdd9fa1448abfe77.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "Noble｜一般",
+        "type": "一般",
+        "order": 2,
+        "start": {
+          "start": "2026-12-04",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2027-01-06",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "酒店/度假村/餐廳/SPA USD 550（追加350）；空間設計 229（追加169）；領導 365（追加275）＋年度行政費30",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe618014bc1ec9eb92d7ccdc",
@@ -1803,19 +1851,19 @@
         "time_zone": null
       },
       "link": "https://www.archdesignaward.com/registration",
-      "fee": "Late：EUR 400／設計",
+      "fee": "Standard：EUR 300／設計",
       "logo": "logos/245dd57cbe6180cfb6e2f1141c7f8c6e.webp",
       "current_stage": {
-        "name": "Arch Design｜Late",
-        "type": "延長",
-        "order": 2,
+        "name": "Arch Design｜Standard",
+        "type": "一般",
+        "order": 1,
         "start": null,
         "deadline": {
           "start": "2027-01-01T21:00:00.000+00:00",
           "end": null,
           "time_zone": null
         },
-        "fee": "EUR 400／設計",
+        "fee": "EUR 300／設計",
         "season": "2027"
       }
     },
@@ -2603,21 +2651,17 @@
         "室內/建築"
       ],
       "status": [
-        "報名中"
+        "已截止"
       ],
       "year": "2027",
-      "stage_deadline": {
-        "start": "2026-12-01",
-        "end": null,
-        "time_zone": null
-      },
+      "stage_deadline": null,
       "final_deadline": {
-        "start": "2026-12-01",
+        "start": "2026-12-15",
         "end": null,
         "time_zone": null
       },
-      "link": "https://internationalarchitectureawards.com/winners/",
-      "fee": "報名中｜2027：EUR 395／件；截止2026-12-01"
+      "link": "https://internationalarchitectureawards.com/about-detail",
+      "fee": "已截止｜最終延長：EUR395／作品"
     },
     {
       "notion_id": "250dd57cbe61802da18febec8270a62a",
@@ -2696,7 +2740,7 @@
         "end": null,
         "time_zone": null
       },
-      "link": "https://museaward.com/advertising-awards.php",
+      "link": "https://www.museaward.com/advertising-awards.php",
       "fee": "最終：單件 USD 165（加類別 120）／系列 USD 220（加類別 180）＋行政費 USD 30／人"
     },
     {
@@ -2787,17 +2831,21 @@
         "包裝"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026 Winter",
-      "stage_deadline": null,
+      "year": "2027 Spring",
+      "stage_deadline": {
+        "start": "2027-02-28",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": {
-        "start": "2026-11-30",
+        "start": "2027-02-28",
         "end": null,
         "time_zone": null
       },
       "link": "https://www.fadauk.com/applications",
-      "fee": "已截止｜2026 冬季：GBP 65／作品／類別"
+      "fee": "2027 春季：GBP 65／作品／類別"
     },
     {
       "notion_id": "245dd57cbe6180659489dec4bfac689d",
@@ -2977,9 +3025,9 @@
       "status": [
         "報名中"
       ],
-      "year": "2026",
+      "year": "2026 S2",
       "stage_deadline": {
-        "start": "2026-10-31",
+        "start": "2026-12-31",
         "end": null,
         "time_zone": null
       },
@@ -2988,8 +3036,8 @@
         "end": null,
         "time_zone": null
       },
-      "link": "https://www.wonderglobalawards.com/",
-      "fee": "報名中｜2026第二季延長早鳥9折：公司 USD 162／自由設計師81／學生63／件；至2026-10-31"
+      "link": "https://www.wonderglobalawards.com/aboutus",
+      "fee": "最終：首件公司/代理 USD 198；自由設計師 99；學生 77"
     }
   ],
   "data_issues": [
@@ -2997,7 +3045,6 @@
     "日本KUKAN設計大獎：沒有任何截止日",
     "美國傑出工業設計獎：沒有任何截止日",
     "美國HD酒店設計大獎：沒有任何截止日",
-    "諾貝爾世界酒店大獎：狀態為報名中，但當前階段截止日 2026/12/3 已過",
     "英國Dezeen設計大獎：沒有任何截止日",
     "英國FX國際室內設計大獎：沒有任何截止日",
     "英國亞洲酒店設計大獎：沒有任何截止日",
