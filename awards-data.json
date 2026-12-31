@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-30T17:42:54+00:00",
+  "synced_at": "2026-12-31T06:38:17+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -864,15 +864,39 @@
         "室內/建築"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026",
-      "stage_deadline": null,
-      "final_deadline": null,
-      "link": "https://awards.hospitalitydesign.com/",
-      "fee": "已截止｜2026最終：USD 320／首件；追加作品／類別220；學生40",
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-02-13T07:59:00.000+00:00",
+        "end": null,
+        "time_zone": null
+      },
+      "final_deadline": {
+        "start": "2027-02-19T07:59:00.000+00:00",
+        "end": null,
+        "time_zone": null
+      },
+      "link": "https://hdprojectawards.secure-platform.com/a/page/rules",
+      "fee": "一般：USD 320／首件；追加作品或類別220；學生40、Design For All 150",
       "logo": "logos/245dd57cbe6180c1be5aceebc9455fa2.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "HD酒店設計獎｜一般",
+        "type": "一般",
+        "order": 1,
+        "start": {
+          "start": "2026-11-19",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2027-02-13T07:59:00.000+00:00",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "USD 320／首件；追加作品或類別220；學生40、Design For All 150",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe61809fa5a1d9140820ef02",
@@ -1238,19 +1262,35 @@
         "包裝"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026",
-      "stage_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-02-15",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": {
-        "start": "2026-10-31",
+        "start": "2027-09-30",
         "end": null,
         "time_zone": null
       },
       "link": "https://www.c2award.com/faqs/",
-      "fee": "已截止｜2026 最終：公司（>4人）EUR 300／件；自由工作者或≤4人 EUR 225；學生 EUR 80；加類別 EUR 200／150／50",
+      "fee": "早鳥：基價：公司 EUR300／加類200；自由工作者或≤4人225／150；學生80／50；早鳥實際折扣待核對",
       "logo": "logos/245dd57cbe618035a991cef8475b848e.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "C2A｜早鳥",
+        "type": "早鳥",
+        "order": 1,
+        "start": null,
+        "deadline": {
+          "start": "2027-02-15",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "基價：公司 EUR300／加類200；自由工作者或≤4人225／150；學生80／50；早鳥實際折扣待核對",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "250dd57cbe6180c6bdd9fa1448abfe77",
@@ -2165,23 +2205,31 @@
         "室內/建築"
       ],
       "status": [
-        "報名中"
+        "已截止"
       ],
-      "year": "年度待確認",
-      "stage_deadline": {
-        "start": "2026-11-18",
-        "end": null,
-        "time_zone": null
-      },
+      "year": "2026",
+      "stage_deadline": null,
       "final_deadline": {
-        "start": "2026-11-18",
+        "start": "2026-12-16",
         "end": null,
         "time_zone": null
       },
-      "link": "https://gada-awards.com/",
-      "fee": "報名中｜2026最終期；金額須登入報名帳戶取得，公開頁未列數值",
+      "link": "https://gada-awards.com/view/about/about/",
+      "fee": "已截止｜費用未公布",
       "logo": "logos/250dd57cbe6180b4b294cf1f3d378e4a.svg",
-      "current_stage": null
+      "current_stage": {
+        "name": "GADA｜最終",
+        "type": "最終",
+        "order": 3,
+        "start": null,
+        "deadline": {
+          "start": "2026-12-16",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "官網標示 $350／件；幣別待確認",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe61805d8d62c017a5e844bd",
@@ -2932,17 +2980,21 @@
         "燈光"
       ],
       "status": [
-        "已截止"
+        "即將開放"
       ],
-      "year": "2026；下一屆未確認",
-      "stage_deadline": null,
-      "final_deadline": {
-        "start": "2026-05-31",
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-01-31",
         "end": null,
         "time_zone": null
       },
-      "link": "https://restaurantandbardesignawards.com/awards-archive.html",
-      "fee": "已截止｜2026 最終：GBP 420／件，另一次性註冊費50；追加類別減20%；適用VAT另計"
+      "final_deadline": {
+        "start": "2027-06-27",
+        "end": null,
+        "time_zone": null
+      },
+      "link": "https://restaurantandbardesignawards.com/awards/schedule",
+      "fee": "早鳥：GBP 360／件＋每位參賽者註冊費60；追加類別減20%；適用VAT另計"
     },
     {
       "notion_id": "245dd57cbe6180f1b53de7eaa80572d5",
@@ -3040,13 +3092,11 @@
     "德國標誌性設計獎 ICONIC Awards：沒有任何截止日",
     "日本KUKAN設計大獎：沒有任何截止日",
     "美國傑出工業設計獎：沒有任何截止日",
-    "美國HD酒店設計大獎：沒有任何截止日",
     "英國Dezeen設計大獎：沒有任何截止日",
     "英國FX國際室內設計大獎：沒有任何截止日",
     "英國亞洲酒店設計大獎：沒有任何截止日",
     "英國國際房地產大獎：沒有任何截止日",
     "英國國際房地產大獎：狀態為報名中，但當前階段截止日空白",
-    "新加坡全球建築設計獎：狀態為報名中，但當前階段截止日 2026/11/18 已過",
     "義大利Rome Design Awards 羅馬設計獎：階段「順序」和截止日先後不一致（依截止日為 一般、最終、最終延長、Last Minute、早鳥、一般、最終、最終延長）"
   ]
 }
