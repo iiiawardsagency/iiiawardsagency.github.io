@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-31T06:38:17+00:00",
+  "synced_at": "2026-12-31T15:22:19+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -273,7 +273,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-30",
+        "start": "2027-01-25",
         "end": null,
         "time_zone": null
       },
@@ -283,23 +283,23 @@
         "time_zone": null
       },
       "link": "https://www.thetokyodesignawards.com/design-awards.php",
-      "fee": "一般：專業 USD 229／件（加類別 169）；個人成就 USD 365／件（加類別 275）＋年度行政費 USD 30／人",
+      "fee": "最終：專業 USD 249／件（加類別 189）；個人成就 USD 405／件（加類別 315）＋年度行政費 USD 30／人",
       "logo": "logos/32edd57cbe618104a442da7a72a53809.webp",
       "current_stage": {
-        "name": "東京設計大獎｜一般",
-        "type": "一般",
-        "order": 2,
+        "name": "東京設計大獎｜最終",
+        "type": "最終",
+        "order": 3,
         "start": {
-          "start": "2026-12-01",
+          "start": "2026-12-31",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-30",
+          "start": "2027-01-25",
           "end": null,
           "time_zone": null
         },
-        "fee": "專業 USD 229／件（加類別 169）；個人成就 USD 365／件（加類別 275）＋年度行政費 USD 30／人",
+        "fee": "專業 USD 249／件（加類別 189）；個人成就 USD 405／件（加類別 315）＋年度行政費 USD 30／人",
         "season": "2027"
       }
     },
