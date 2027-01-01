@@ -1,5 +1,5 @@
 {
-  "synced_at": "2027-01-01T02:47:51+00:00",
+  "synced_at": "2027-01-01T11:16:38+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -547,15 +547,39 @@
         "傳達"
       ],
       "status": [
-        "已截止"
+        "即將開放"
       ],
-      "year": "年度待確認",
-      "stage_deadline": null,
-      "final_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-02-22",
+        "end": null,
+        "time_zone": null
+      },
+      "final_deadline": {
+        "start": "2027-05-07",
+        "end": null,
+        "time_zone": null
+      },
       "link": "https://www.idsa.org/awards-recognitions/idea/",
-      "fee": "已截止｜2026最終：USD 660（IDSA專業會員）／305（學生會員）／985（非會員）；二審另575／150／815",
+      "fee": "Round 1 早鳥：會員 USD 450／非會員 750／學生會員 150",
       "logo": "logos/245dd57cbe61803f87a6d887f029aeb3.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "IDEA｜Round 1 早鳥",
+        "type": "早鳥",
+        "order": 1,
+        "start": {
+          "start": "2027-01-04",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2027-02-22",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "會員 USD 450／非會員 750／學生會員 150",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe61804c8de4d7d4f02512a4",
@@ -637,12 +661,12 @@
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-08-31",
+        "start": "2027-09-30",
         "end": null,
         "time_zone": null
       },
       "link": "https://architectureprize.com/info/",
-      "fee": "Early：專業 USD 315（EUR 264）；加類別再減 30%",
+      "fee": "Early：專業 USD 337.50（EUR 281，基價減 25%）；加類別再減 30%",
       "logo": "logos/245dd57cbe6180489e8ce238225c7563.webp",
       "current_stage": {
         "name": "AMP｜Early",
@@ -654,7 +678,7 @@
           "end": null,
           "time_zone": null
         },
-        "fee": "專業 USD 315（EUR 264）；加類別再減 30%",
+        "fee": "專業 USD 337.50（EUR 281，基價減 25%）；加類別再減 30%",
         "season": "2027"
       }
     },
@@ -1276,7 +1300,7 @@
         "time_zone": null
       },
       "link": "https://www.c2award.com/faqs/",
-      "fee": "早鳥：基價：公司 EUR300／加類200；自由工作者或≤4人225／150；學生80／50；早鳥實際折扣待核對",
+      "fee": "早鳥：公司 EUR 225／自由工作者或≤4人 168.75／學生 60（基價 300／225／80 減 25%，依官網折扣計算）；加類別基價 200／150／50，官網未說明是否同享折扣",
       "logo": "logos/245dd57cbe618035a991cef8475b848e.webp",
       "current_stage": {
         "name": "C2A｜早鳥",
@@ -1288,7 +1312,7 @@
           "end": null,
           "time_zone": null
         },
-        "fee": "基價：公司 EUR300／加類200；自由工作者或≤4人225／150；學生80／50；早鳥實際折扣待核對",
+        "fee": "公司 EUR 225／自由工作者或≤4人 168.75／學生 60（基價 300／225／80 減 25%，依官網折扣計算）；加類別基價 200／150／50，官網未說明是否同享折扣",
         "season": "2027"
       }
     },
@@ -2749,7 +2773,7 @@
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-03-20",
+        "start": "2027-03-17",
         "end": null,
         "time_zone": null
       },
@@ -3091,13 +3115,11 @@
   "data_issues": [
     "德國標誌性設計獎 ICONIC Awards：沒有任何截止日",
     "日本KUKAN設計大獎：沒有任何截止日",
-    "美國傑出工業設計獎：沒有任何截止日",
     "英國Dezeen設計大獎：沒有任何截止日",
     "英國FX國際室內設計大獎：沒有任何截止日",
     "英國亞洲酒店設計大獎：沒有任何截止日",
     "英國國際房地產大獎：沒有任何截止日",
     "英國國際房地產大獎：狀態為報名中，但當前階段截止日空白",
-    "美國傑出工業設計獎：有 1 個待審核階段（IDEA｜一般（日期已確認，費用待確認））",
     "英國倫敦國際獎（簡稱LIA）：有 2 個待審核階段（LIA｜第二階段早鳥、LIA｜第一階段早鳥）",
     "義大利Rome Design Awards 羅馬設計獎：階段「順序」和截止日先後不一致（依截止日為 一般、最終、最終延長、Last Minute、早鳥、一般、最終、最終延長）"
   ]
