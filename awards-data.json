@@ -1,5 +1,5 @@
 {
-  "synced_at": "2027-01-01T11:16:38+00:00",
+  "synced_at": "2027-01-01T18:55:33+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -314,21 +314,17 @@
         "包裝"
       ],
       "status": [
-        "報名中"
+        "已截止"
       ],
       "year": "2026（評審2027）",
-      "stage_deadline": {
-        "start": "2026-12-31",
-        "end": null,
-        "time_zone": null
-      },
+      "stage_deadline": null,
       "final_deadline": {
         "start": "2026-12-31",
         "end": null,
         "time_zone": null
       },
       "link": "https://idpa-japan.com/ja/エントリー方法/",
-      "fee": "後期：專業賞 JPY 120,000／獎；Designer TOP10 220,000；TOP100 100,000；Agency TOP10 220,000",
+      "fee": "已截止｜後期：專業賞 JPY 120,000／獎；Designer TOP10 220,000；TOP100 100,000；Agency TOP10 220,000",
       "logo": "logos/245dd57cbe61805193e4c488fa04a354.webp",
       "current_stage": {
         "name": "IDPA 先鋒設計獎｜後期",
@@ -363,7 +359,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-31",
+        "start": "2027-01-15",
         "end": null,
         "time_zone": null
       },
@@ -373,23 +369,23 @@
         "time_zone": null
       },
       "link": "https://www.skydesignawards.com/2027-submission-guidelines",
-      "fee": "一般：USD 420／件",
+      "fee": "延遲：USD 499／件",
       "logo": "logos/245dd57cbe6180a29028e0ed302f7031.webp",
       "current_stage": {
-        "name": "天空設計大獎｜一般",
-        "type": "一般",
-        "order": 2,
+        "name": "天空設計大獎｜延遲",
+        "type": "最終",
+        "order": 3,
         "start": {
-          "start": "2026-12-01",
+          "start": "2027-01-01",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-31",
+          "start": "2027-01-15",
           "end": null,
           "time_zone": null
         },
-        "fee": "USD 420／件",
+        "fee": "USD 499／件",
         "season": "2027"
       }
     },
@@ -1800,7 +1796,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-31",
+        "start": "2027-02-28",
         "end": null,
         "time_zone": null
       },
@@ -1810,23 +1806,23 @@
         "time_zone": null
       },
       "link": "https://loopdesignawards.com/",
-      "fee": "Super Early：EUR 100／件（含稅）",
+      "fee": "Early：EUR 150／件（含稅）",
       "logo": "logos/250dd57cbe6180e594dfcbd8d435bfe9.webp",
       "current_stage": {
-        "name": "LOOP｜Super Early",
+        "name": "LOOP｜Early",
         "type": "早鳥",
-        "order": 2,
+        "order": 3,
         "start": {
-          "start": "2026-12-02",
+          "start": "2027-01-01",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-31",
+          "start": "2027-02-28",
           "end": null,
           "time_zone": null
         },
-        "fee": "EUR 100／件（含稅）",
+        "fee": "EUR 150／件（含稅）",
         "season": "2027"
       }
     },
@@ -3099,7 +3095,7 @@
       ],
       "year": "2026 S2",
       "stage_deadline": {
-        "start": "2026-12-31",
+        "start": "2027-01-31",
         "end": null,
         "time_zone": null
       },
@@ -3109,7 +3105,7 @@
         "time_zone": null
       },
       "link": "https://www.wonderglobalawards.com/aboutus",
-      "fee": "最終：首件公司/代理 USD 198；自由設計師 99；學生 77"
+      "fee": "最終延長：首件公司/代理 USD 207；自由設計師 103.5；學生 80.5"
     }
   ],
   "data_issues": [
