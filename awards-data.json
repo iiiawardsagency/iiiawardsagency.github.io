@@ -1,7 +1,7 @@
 {
-  "synced_at": "2027-01-02T07:48:00+00:00",
+  "synced_at": "2027-01-02T15:25:05+00:00",
   "notion_valid_records": 100,
-  "notion_blank_name_records": 1,
+  "notion_blank_name_records": 0,
   "card_count": 70,
   "cards": [
     {
@@ -28,9 +28,25 @@
         "time_zone": null
       },
       "link": "https://ifdesign.com/en/if-design-award-and-jury?utm_medium=cpc&utm_source=google&utm_campaign=GLOBAL_SEA_Generic_Akquise_2025&gad_source=1&gad_campaignid=22666830880&gbraid=0AAAAACSO7qdRysdGPE0kveiLfSmKeQhwe&gclid=Cj0KCQjwzOvEBhDVARIsADHfJJSIhS_IHIJi2NLLqyuM3tnUD_T-7Dhb7XjV0d7q5RnuoA7FpuM9fIoaAleREALw_wcB",
-      "fee": "已截止｜2027 最終：EUR 500／件（Last Chance）；入圍另收 Final Jury EUR 300／件",
+      "fee": "已截止｜Last Chance：EUR 500／件",
       "logo": "logos/245dd57cbe61809694c0d68d7dc83169.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "iF｜Last Chance",
+        "type": "最終",
+        "order": 3,
+        "start": {
+          "start": "2026-09-19",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-11-04",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "EUR 500／件",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe6180a4b7bdf9c07b6ddc92",
@@ -190,9 +206,25 @@
         "time_zone": null
       },
       "link": "https://www.german-design-award.com/en/services-and-fees",
-      "fee": "已截止｜2027 最終：EUR 590／件，未稅",
+      "fee": "已截止｜最終：EUR 590／件，未稅",
       "logo": "logos/245dd57cbe618049b213c60e9def2b07.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "German Design Award｜最終",
+        "type": "最終",
+        "order": 3,
+        "start": {
+          "start": "2026-09-12",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-09-18",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "EUR 590／件，未稅",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe6180adbeefde12e7f76126",
@@ -205,15 +237,39 @@
         "燈光"
       ],
       "status": [
-        "已截止"
+        "即將開放"
       ],
-      "year": "2026；2027費用未公布",
-      "stage_deadline": null,
-      "final_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-03-25",
+        "end": null,
+        "time_zone": null
+      },
+      "final_deadline": {
+        "start": "2027-05-14",
+        "end": null,
+        "time_zone": null
+      },
       "link": "https://iconic-awards.com/en/fees",
-      "fee": "已截止｜2026 最終：EUR 350／件，未稅",
+      "fee": "早鳥：EUR 300／件，未稅",
       "logo": "logos/245dd57cbe6180adbeefde12e7f76126.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "ICONIC Awards｜早鳥",
+        "type": "早鳥",
+        "order": 1,
+        "start": {
+          "start": "2027-02-22",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2027-03-25",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "EUR 300／件，未稅",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe6180e09bdbc52f3864a944",
@@ -229,7 +285,7 @@
       "status": [
         "已截止"
       ],
-      "year": "2026；2027未確認公布",
+      "year": "2026",
       "stage_deadline": null,
       "final_deadline": {
         "start": "2026-05-21",
@@ -237,9 +293,25 @@
         "time_zone": null
       },
       "link": "https://archive.g-mark.org/entryguide/en/",
-      "fee": "已截止｜2026 最終：初審 JPY 16,500／件；二審另71,500",
+      "fee": "已截止｜報名（一次審查）：JPY 16,500／件",
       "logo": "logos/245dd57cbe6180e09bdbc52f3864a944.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "Good Design Award｜報名（一次審查）",
+        "type": "最終",
+        "order": 1,
+        "start": {
+          "start": "2026-04-01",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-05-21",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "JPY 16,500／件",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe6180a7b559ff20ad71bdd2",
@@ -408,9 +480,25 @@
         "time_zone": null
       },
       "link": "https://www.tidaward.org.tw/en/enter-competition-2026/",
-      "fee": "已截止｜2026 最終：一般 NTD 12,000；CSID會員 8,000；新銳 6,000／件；入圍複審另12,000",
+      "fee": "已截止｜一般：一般 NTD 12,000；CSID會員 8,000；新銳 6,000／件",
       "logo": "logos/245dd57cbe61801aa01adcda231ea930.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "TID｜一般",
+        "type": "最終",
+        "order": 2,
+        "start": {
+          "start": "2026-02-12",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-04-10",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "一般 NTD 12,000；CSID會員 8,000；新銳 6,000／件",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe6180b3aff8c49b8020a72d",
@@ -432,9 +520,25 @@
         "time_zone": null
       },
       "link": "https://www.goldenpin.org.tw/goldenpin/en",
-      "fee": "已截止｜2026 最終：NTD 9,000／件",
+      "fee": "已截止｜一般：NTD 9,000／件",
       "logo": "logos/245dd57cbe6180b3aff8c49b8020a72d.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "金點設計獎｜一般",
+        "type": "最終",
+        "order": 2,
+        "start": {
+          "start": "2026-05-13",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-06-15",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "NTD 9,000／件",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe61807aaf98ec4bdebfa51f",
@@ -456,9 +560,25 @@
         "time_zone": null
       },
       "link": "https://www.tgdaward.org/index.html",
-      "fee": "已截止｜2026最終：設計／概念 NTD 9,000；工程管理／特別議題10,000；學生1,000／件",
+      "fee": "已截止｜一般：設計／概念 NTD 9,000；工程管理／特別議題 10,000；學生 1,000／件",
       "logo": "logos/245dd57cbe61807aaf98ec4bdebfa51f.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "金創獎｜一般",
+        "type": "最終",
+        "order": 2,
+        "start": {
+          "start": "2026-03-01",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-04-15",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "設計／概念 NTD 9,000；工程管理／特別議題 10,000；學生 1,000／件",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe618018892fe33302be74ee",
@@ -470,7 +590,7 @@
       "status": [
         "已截止"
       ],
-      "year": "2026；下一屆未確認",
+      "year": "2026",
       "stage_deadline": null,
       "final_deadline": {
         "start": "2026-03-31",
@@ -478,9 +598,25 @@
         "time_zone": null
       },
       "link": "https://www.tintaward.com",
-      "fee": "已截止｜2026 最終：NTD 8,000／件；中國報名 CNY 2,000",
+      "fee": "已截止｜延長：NTD 8,000／件；中國報名 CNY 2,000",
       "logo": "logos/245dd57cbe618018892fe33302be74ee.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "金邸獎 TINTA｜延長",
+        "type": "延長",
+        "order": 3,
+        "start": {
+          "start": "2026-03-21",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-03-31",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "NTD 8,000／件；中國報名 CNY 2,000",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe6180459990df36c435d4c1",
@@ -596,9 +732,25 @@
         "time_zone": null
       },
       "link": "https://www.idesignawards.com/discipline-interior/",
-      "fee": "已截止｜2026 最終：室內設計 EUR 250（專業）／80（學生）；同次付款追加200／60；追加類別半價",
+      "fee": "已截止｜最終：專業 EUR 250／學生 80；同次付款追加件 200／60",
       "logo": "logos/245dd57cbe61804c8de4d7d4f02512a4.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "IDA｜最終",
+        "type": "最終",
+        "order": 5,
+        "start": {
+          "start": "2026-09-16",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-10-15",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "專業 EUR 250／學生 80；同次付款追加件 200／60",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe61801ba9ebe6b1d5b42a1b",
@@ -771,7 +923,7 @@
       "status": [
         "已截止"
       ],
-      "year": "2026；2027目前僅意向登記",
+      "year": "2026",
       "stage_deadline": null,
       "final_deadline": {
         "start": "2026-04-24",
@@ -779,9 +931,25 @@
         "time_zone": null
       },
       "link": "https://worldarchitecturefestival.com/WAF2026/en/page/faqs",
-      "fee": "已截止｜2026 最終：建築／未來／景觀 GBP 995；室內845／件；適用VAT另計",
+      "fee": "已截止｜Standard：建築／未來／景觀 GBP 895；室內 745／件；適用VAT另計",
       "logo": "logos/245dd57cbe618037bcedf3458e901c55.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "WAF／INSIDE｜Standard",
+        "type": "一般",
+        "order": 2,
+        "start": {
+          "start": "2026-03-14",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-04-24",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "建築／未來／景觀 GBP 895；室內 745／件；適用VAT另計",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "246dd57cbe61807f83d5edc84c071f96",
@@ -804,9 +972,25 @@
         "time_zone": null
       },
       "link": "https://wada.iaaalliance.com",
-      "fee": "已截止｜2026 最終：USD 200／件",
+      "fee": "已截止｜最終：USD 200／件",
       "logo": "logos/246dd57cbe61807f83d5edc84c071f96.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "WADA｜最終",
+        "type": "最終",
+        "order": 3,
+        "start": {
+          "start": "2026-07-31",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-11-13",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "USD 200／件",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe6180d5a9c7efc60ad7f793",
@@ -821,19 +1005,35 @@
         "活動"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026",
-      "stage_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-03-25",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": {
-        "start": "2026-11-05",
+        "start": "2027-09-23",
         "end": null,
         "time_zone": null
       },
       "link": "https://betterfutureawards.com/d100/programs.asp",
-      "fee": "已截止｜2026：一般設計類 EUR 562.45／提名（Late）；特殊類別另價；無額外得獎費",
+      "fee": "Launch：EUR 487.05／件（一般設計類）",
       "logo": "logos/245dd57cbe6180d5a9c7efc60ad7f793.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "Better Future 紐約｜Launch",
+        "type": "早鳥",
+        "order": 1,
+        "start": null,
+        "deadline": {
+          "start": "2027-03-25",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "EUR 487.05／件（一般設計類）",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "251dd57cbe61801bb443dcb27d0aec7d",
@@ -1095,14 +1295,26 @@
       "year": "2026 Pro",
       "stage_deadline": null,
       "final_deadline": {
-        "start": "2026-11-17T16:00:00.000+08:00",
+        "start": "2026-11-16",
         "end": null,
         "time_zone": null
       },
       "link": "https://www.sparkawards.com/",
-      "fee": "已截止｜2026 Pro：專業一般類 USD 675／件；平面 USD 430／件（Late）；入圍另收 USD 575／195 複審費",
+      "fee": "已截止｜Late & Final：專業一般類 USD 675／件；平面 430／件",
       "logo": "logos/245dd57cbe6180b584ddcfe0b501c0bc.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "SPARK｜Late & Final",
+        "type": "最終",
+        "order": 3,
+        "start": null,
+        "deadline": {
+          "start": "2026-11-16",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "專業一般類 USD 675／件；平面 430／件",
+        "season": "2026 Pro"
+      }
     },
     {
       "notion_id": "245dd57cbe61803e802fe2b4e18f2f27",
@@ -1409,19 +1621,39 @@
         "燈光"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026",
-      "stage_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-03-31",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": {
-        "start": "2026-10-10",
+        "start": "2027-09-30",
         "end": null,
         "time_zone": null
       },
       "link": "https://www.4futureawards.com/",
-      "fee": "已截止｜2026 最終：USD 300／件",
+      "fee": "早鳥：USD 200／件",
       "logo": "logos/250dd57cbe6180dfa70ada2385cbec79.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "4 Future Awards｜早鳥",
+        "type": "早鳥",
+        "order": 1,
+        "start": {
+          "start": "2027-01-01",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2027-03-31",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "USD 200／件",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe6180ba8f5bcf02583d9eaf",
@@ -1564,11 +1796,31 @@
       ],
       "year": "2026",
       "stage_deadline": null,
-      "final_deadline": null,
+      "final_deadline": {
+        "start": "2026-06-03",
+        "end": null,
+        "time_zone": null
+      },
       "link": "https://www.dezeen.com/awards/",
-      "fee": "已截止｜2026最終：GBP 270／類別（個人／≤10人公司）；540／類別（≥11人公司）",
+      "fee": "已截止｜Late：GBP 270／類別（≤10人）；540／類別（≥11人）",
       "logo": "logos/245dd57cbe6180a5bfccdebeb217de53.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "Dezeen Awards｜Late",
+        "type": "最終",
+        "order": 3,
+        "start": {
+          "start": "2026-05-28",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-06-03",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "GBP 270／類別（≤10人）；540／類別（≥11人）",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe6180ce8f49ecac2383e4c8",
@@ -1678,9 +1930,25 @@
         "time_zone": null
       },
       "link": "https://outstandingpropertyaward.com/prize/entry-fees/",
-      "fee": "已截止｜2026 最終：USD 330（≤10人）／550（10–49人）／770（≥50人）；追加類別220",
+      "fee": "已截止｜Latecomer：USD 330（≤10人）／550（10–49人）／770（≥50人）；追加類別 220",
       "logo": "logos/245dd57cbe6180288475fdc6b3a19491.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "OPAL｜Latecomer",
+        "type": "最終",
+        "order": 3,
+        "start": {
+          "start": "2026-10-14",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-10-22",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "USD 330（≤10人）／550（10–49人）／770（≥50人）；追加類別 220",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe61809fa198da02ff682e9e",
@@ -1700,9 +1968,25 @@
         "time_zone": null
       },
       "link": "https://www.sbidawards.com/about-the-awards/faqs/",
-      "fee": "已截止｜2026 最終：GBP 325／件，另VAT及每位報名者行政費50；會員首件免費、追加250",
+      "fee": "已截止｜延長：GBP 325／件，另VAT及每位報名者行政費50",
       "logo": "logos/245dd57cbe61809fa198da02ff682e9e.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "SBID｜延長",
+        "type": "延長",
+        "order": 3,
+        "start": {
+          "start": "2026-05-30",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-06-26",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "GBP 325／件，另VAT及每位報名者行政費50",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe618091a83cfed9668ab5ca",
@@ -1770,17 +2054,33 @@
       "status": [
         "已截止"
       ],
-      "year": "2026；下一屆未確認",
+      "year": "2026",
       "stage_deadline": null,
       "final_deadline": {
-        "start": "2026-06-11T23:00:00.000+02:00",
+        "start": "2026-06-11",
         "end": null,
         "time_zone": null
       },
       "link": "https://frameweb.com/?modus=homepage",
-      "fee": "已截止｜2026最終：EUR 395／件",
+      "fee": "已截止｜Late：EUR 395／件",
       "logo": "logos/245dd57cbe6180f0b68bd822514d2383.svg",
-      "current_stage": null
+      "current_stage": {
+        "name": "FRAME Awards｜Late",
+        "type": "最終",
+        "order": 3,
+        "start": {
+          "start": "2026-05-01",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-06-11",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "EUR 395／件",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "250dd57cbe6180e594dfcbd8d435bfe9",
@@ -1876,7 +2176,7 @@
       "status": [
         "已截止"
       ],
-      "year": "2026；下一屆未確認",
+      "year": "2026",
       "stage_deadline": null,
       "final_deadline": {
         "start": "2026-09-13",
@@ -1884,9 +2184,25 @@
         "time_zone": null
       },
       "link": "https://designskill.org/",
-      "fee": "已截止｜2026最終：USD 220／件；追加類別110；學生110／件、追加55",
+      "fee": "已截止｜Late：USD 220／件；追加類別 110；學生 110／件、追加 55",
       "logo": "logos/250dd57cbe618091b10cd198539692ad.svg",
-      "current_stage": null
+      "current_stage": {
+        "name": "Design Skill Awards｜Late",
+        "type": "最終",
+        "order": 5,
+        "start": {
+          "start": "2026-08-08",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-09-13",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "USD 220／件；追加類別 110；學生 110／件、追加 55",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe6180cfb6e2f1141c7f8c6e",
@@ -1901,12 +2217,12 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2027-02-01T21:00:00.000+00:00",
+        "start": "2027-02-01",
         "end": null,
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-03-01T21:00:00.000+00:00",
+        "start": "2027-03-01",
         "end": null,
         "time_zone": null
       },
@@ -1919,7 +2235,7 @@
         "order": 2,
         "start": null,
         "deadline": {
-          "start": "2027-02-01T21:00:00.000+00:00",
+          "start": "2027-02-01",
           "end": null,
           "time_zone": null
         },
@@ -1936,19 +2252,35 @@
         "產品"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026",
-      "stage_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-04-30",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": {
-        "start": "2026-10-18",
+        "start": "2027-09-12",
         "end": null,
         "time_zone": null
       },
       "link": "https://bltawards.com/faqs/",
-      "fee": "已截止｜2026 最終：CHF 297（專業）／88（學生）／件，含VAT及晚鳥加成",
+      "fee": "早鳥：專業 CHF 252／學生 72（推算，實際以官方為準）",
       "logo": "logos/245dd57cbe6180c0bb71e970112959e9.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "BLT｜早鳥",
+        "type": "早鳥",
+        "order": 1,
+        "start": null,
+        "deadline": {
+          "start": "2027-04-30",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "專業 CHF 252／學生 72（推算，實際以官方為準）",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe61805489bff445aa7d1395",
@@ -1959,19 +2291,35 @@
         "產品"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2026",
-      "stage_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-04-30",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": {
-        "start": "2026-10-18",
+        "start": "2027-10-24",
         "end": null,
         "time_zone": null
       },
       "link": "https://litawards.com/faqs/",
-      "fee": "已截止｜2026 最終：CHF 253（專業）／110（學生）／件，含瑞士VAT",
+      "fee": "早鳥：專業 CHF 207／學生 90（推算，實際以官方為準）",
       "logo": "logos/245dd57cbe61805489bff445aa7d1395.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "LIT｜早鳥",
+        "type": "早鳥",
+        "order": 1,
+        "start": null,
+        "deadline": {
+          "start": "2027-04-30",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "專業 CHF 207／學生 90（推算，實際以官方為準）",
+        "season": "2027"
+      }
     },
     {
       "notion_id": "245dd57cbe61800e9ea8fbe8ae81dfcd",
@@ -2116,7 +2464,7 @@
       "current_stage": {
         "name": "羅馬設計獎｜早鳥",
         "type": "早鳥",
-        "order": 1,
+        "order": 5,
         "start": {
           "start": "2026-12-11",
           "end": null,
@@ -2191,9 +2539,25 @@
         "time_zone": null
       },
       "link": "https://architecture-collection.com/registration-adca/",
-      "fee": "已截止｜2026 最終：EUR 210／首件、120／追加；學生105／60；個人含23%VAT，公司未稅",
+      "fee": "已截止｜Late：EUR 210／首件；追加類別 120",
       "logo": "logos/245dd57cbe6180c7866aec0aa750f490.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "ADC Awards｜Late",
+        "type": "最終",
+        "order": 5,
+        "start": {
+          "start": "2026-09-23",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-10-16",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "EUR 210／首件；追加類別 120",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe6180a59e65e2109da521ff",
@@ -2208,14 +2572,30 @@
       "year": "2026",
       "stage_deadline": null,
       "final_deadline": {
-        "start": "2026-08-31T12:00:00.000+08:00",
+        "start": "2026-08-31",
         "end": null,
         "time_zone": null
       },
       "link": "https://sidawards.sg/",
-      "fee": "已截止｜2026最後已公布費率：SGD654／案（一般期）",
+      "fee": "已截止｜一般：SGD 654／件",
       "logo": "logos/245dd57cbe6180a59e65e2109da521ff.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "SIDA｜一般",
+        "type": "最終",
+        "order": 2,
+        "start": {
+          "start": "2026-07-01",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-08-31",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "SGD 654／件",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "250dd57cbe6180b4b294cf1f3d378e4a",
@@ -2235,7 +2615,7 @@
         "time_zone": null
       },
       "link": "https://gada-awards.com/view/about/about/",
-      "fee": "已截止｜費用未公布",
+      "fee": "已截止｜最終：350／件（官網只標 ，沒寫幣別）",
       "logo": "logos/250dd57cbe6180b4b294cf1f3d378e4a.svg",
       "current_stage": {
         "name": "GADA｜最終",
@@ -2247,7 +2627,7 @@
           "end": null,
           "time_zone": null
         },
-        "fee": "官網標示 $350／件；幣別待確認",
+        "fee": "350／件（官網只標 ，沒寫幣別）",
         "season": "2026"
       }
     },
@@ -2266,12 +2646,12 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2027-04-29T23:00:00.000+08:00",
+        "start": "2027-04-29",
         "end": null,
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-06-30T23:00:00.000+08:00",
+        "start": "2027-06-30",
         "end": null,
         "time_zone": null
       },
@@ -2288,7 +2668,7 @@
           "time_zone": null
         },
         "deadline": {
-          "start": "2027-04-29T23:00:00.000+08:00",
+          "start": "2027-04-29",
           "end": null,
           "time_zone": null
         },
@@ -2312,7 +2692,7 @@
       "year": "2027",
       "stage_deadline": null,
       "final_deadline": {
-        "start": "2026-12-30T15:00:00.000+00:00",
+        "start": "2026-12-30",
         "end": null,
         "time_zone": null
       },
@@ -2322,14 +2702,14 @@
       "current_stage": {
         "name": "亞洲設計大獎｜Late",
         "type": "最終",
-        "order": 2,
+        "order": 3,
         "start": {
           "start": "2026-12-03",
           "end": null,
           "time_zone": null
         },
         "deadline": {
-          "start": "2026-12-30T15:00:00.000+00:00",
+          "start": "2026-12-30",
           "end": null,
           "time_zone": null
         },
@@ -2358,9 +2738,25 @@
         "time_zone": null
       },
       "link": "https://www.apida.hk/call-for-entries/entry-fee-payment",
-      "fee": "已截止｜2026 最終：HKD 2,480（非會員）／1,480（會員）；學生免費；電匯另260",
+      "fee": "已截止｜一般：HKD 2,480（非會員）／1,480（會員）；學生免費",
       "logo": "logos/245dd57cbe6180b3a2bdd2eeffac4d43.webp",
-      "current_stage": null
+      "current_stage": {
+        "name": "APIDA｜一般",
+        "type": "最終",
+        "order": 2,
+        "start": {
+          "start": "2026-06-13",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-08-07",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "HKD 2,480（非會員）／1,480（會員）；學生免費",
+        "season": "2026"
+      }
     },
     {
       "notion_id": "245dd57cbe618025a031dfc44e0bf135",
@@ -2375,7 +2771,7 @@
       "status": [
         "已截止"
       ],
-      "year": "2026；下一屆未確認",
+      "year": "2026",
       "stage_deadline": null,
       "final_deadline": {
         "start": "2026-05-08",
@@ -2383,9 +2779,25 @@
         "time_zone": null
       },
       "link": "https://good-design.org/australian-good-design-awards/timeline-fees/",
-      "fee": "已截止｜2026 最終：AUD 495／件；社會影響／概念245；Next Gen免費；另加GST",
+      "fee": "已截止｜最終：AUD 495／件；社會影響／概念 245；Next Gen 免費；另加GST",
       "logo": "logos/245dd57cbe618025a031dfc44e0bf135.svg",
-      "current_stage": null
+      "current_stage": {
+        "name": "Good Design Australia｜最終",
+        "type": "最終",
+        "order": 2,
+        "start": {
+          "start": "2026-03-21",
+          "end": null,
+          "time_zone": null
+        },
+        "deadline": {
+          "start": "2026-05-08",
+          "end": null,
+          "time_zone": null
+        },
+        "fee": "AUD 495／件；社會影響／概念 245；Next Gen 免費；另加GST",
+        "season": "2026"
+      }
     }
   ],
   "records_without_logo": [
@@ -2401,13 +2813,21 @@
         "活動"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2025",
-      "stage_deadline": null,
-      "final_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-02-18",
+        "end": null,
+        "time_zone": null
+      },
+      "final_deadline": {
+        "start": "2027-08-19",
+        "end": null,
+        "time_zone": null
+      },
       "link": "https://betterfutureawards.com/d100/programs.asp",
-      "fee": "已截止｜2026最終：EUR 540.60／一般設計提名；無額外得獎費，特殊類別另價"
+      "fee": "Launch：EUR 477.5／件（一般設計類）"
     },
     {
       "notion_id": "245dd57cbe6180f8bfe8f4f876953cf3",
@@ -2426,17 +2846,17 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-12-17",
+        "start": "2027-05-13",
         "end": null,
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-02-25",
+        "start": "2027-05-13",
         "end": null,
         "time_zone": null
       },
       "link": "https://betterfutureawards.com/d100/programs.asp",
-      "fee": "一般設計類 EUR 526.65／提名（Standard）；NEXT Futures等特別類別另價；無額外得獎費"
+      "fee": "Late：EUR 585.15／件（一般設計類）"
     },
     {
       "notion_id": "245dd57cbe6180789819c35e763016ae",
@@ -2446,17 +2866,21 @@
         "室內/建築"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2025屆（2026評選）；下一屆未確認",
-      "stage_deadline": null,
-      "final_deadline": {
-        "start": "2025-08-31",
+      "year": "2026",
+      "stage_deadline": {
+        "start": "2027-02-22",
         "end": null,
         "time_zone": null
       },
-      "link": "https://idcs.sg/dea2025/page/entry-fees/",
-      "fee": "已截止｜2025 最終：SGD 570（會員）／640（非會員）；學生55／65；另加付款手續費2%"
+      "final_deadline": {
+        "start": "2027-02-22",
+        "end": null,
+        "time_zone": null
+      },
+      "link": "https://idcs.sg/dea2026/page/entry-fees",
+      "fee": "一般：會員 SGD 599／非會員 672；學生會員 58／學生非會員 68"
     },
     {
       "notion_id": "245dd57cbe6180949ab5ea091c380b27",
@@ -2468,7 +2892,7 @@
       "status": [
         "已截止"
       ],
-      "year": "2026；下一屆未確認",
+      "year": "2026",
       "stage_deadline": null,
       "final_deadline": {
         "start": "2026-05-07",
@@ -2476,7 +2900,7 @@
         "time_zone": null
       },
       "link": "https://landezine-award.com",
-      "fee": "已截止｜2026 最終：EUR 250（專業）／40（學生作品集）；會員減20%"
+      "fee": "已截止｜Late：專業 EUR 250／件；學生作品集 40"
     },
     {
       "notion_id": "250dd57cbe61808b9641ffcaf89a03bc",
@@ -2516,13 +2940,21 @@
         "活動"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2025",
-      "stage_deadline": null,
-      "final_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-03-04",
+        "end": null,
+        "time_zone": null
+      },
+      "final_deadline": {
+        "start": "2027-09-02",
+        "end": null,
+        "time_zone": null
+      },
       "link": "https://betterfutureawards.com/d100/programs.asp",
-      "fee": "已截止｜2026最終：EUR 562.45／一般設計提名；無額外得獎費，特殊類別另價"
+      "fee": "Launch：EUR 477.5／件（一般設計類）"
     },
     {
       "notion_id": "250dd57cbe61804f9d73df1fd65b6952",
@@ -2569,7 +3001,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2026-11-19",
+        "start": "2027-02-18",
         "end": null,
         "time_zone": null
       },
@@ -2579,7 +3011,7 @@
         "time_zone": null
       },
       "link": "https://betterfutureawards.com/d100/programs.asp",
-      "fee": "報名中｜2027 Launch：AUD 528.70／一般設計提名，未稅；適用10%GST時共581.57；特殊類別另價"
+      "fee": "Standard：AUD 594.7／件（一般設計類），未稅"
     },
     {
       "notion_id": "245dd57cbe618024ad8dd7cb8ea1619d",
@@ -2594,21 +3026,17 @@
         "活動"
       ],
       "status": [
-        "報名中"
+        "已截止"
       ],
       "year": "2027",
-      "stage_deadline": {
-        "start": "2026-11-19",
-        "end": null,
-        "time_zone": null
-      },
+      "stage_deadline": null,
       "final_deadline": {
-        "start": "2026-11-19",
+        "start": "2026-12-22",
         "end": null,
         "time_zone": null
       },
       "link": "https://betterfutureawards.com/d100/programs.asp",
-      "fee": "報名中｜2027 Late：AUD 635.15／一般設計提名，未稅；適用10%GST時共698.67；特殊類別另價"
+      "fee": "已截止｜Late：AUD 635.15／件（一般設計類），未稅"
     },
     {
       "notion_id": "245dd57cbe6180afb974c57151a3091d",
@@ -2623,13 +3051,21 @@
         "傳達"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2025",
-      "stage_deadline": null,
-      "final_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-01-21",
+        "end": null,
+        "time_zone": null
+      },
+      "final_deadline": {
+        "start": "2027-07-22",
+        "end": null,
+        "time_zone": null
+      },
       "link": "https://betterfutureawards.com/d100/programs.asp",
-      "fee": "已截止｜2026最終：AUD 622.70／一般設計提名，未稅；適用10%GST時共684.97；無額外得獎費"
+      "fee": "Launch：AUD 539.3／件（一般設計類），未稅"
     },
     {
       "notion_id": "246dd57cbe618061b64cf9360de8e6de",
@@ -2824,17 +3260,17 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2027-01-28",
+        "start": "2027-04-29",
         "end": null,
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-01-28",
+        "start": "2027-04-29",
         "end": null,
         "time_zone": null
       },
       "link": "https://betterfutureawards.com/d100/programs.asp",
-      "fee": "一般設計類 EUR 573.70／提名（Late）；特殊類別另價；無額外得獎費"
+      "fee": "Late：EUR 573.7／件（一般設計類）"
     },
     {
       "notion_id": "245dd57cbe6180b1a1abc44626857a39",
@@ -2849,7 +3285,7 @@
       "status": [
         "已截止"
       ],
-      "year": "2026；下一屆未確認",
+      "year": "2026",
       "stage_deadline": null,
       "final_deadline": {
         "start": "2026-06-15",
@@ -2857,7 +3293,7 @@
         "time_zone": null
       },
       "link": "https://www.theplan.it/eng/theplan-award-bando/2026",
-      "fee": "已截止｜2026 最終：EUR 349／件，含VAT"
+      "fee": "已截止｜最終：EUR 349／件，含VAT"
     },
     {
       "notion_id": "245dd57cbe6180998ff2d0f8dead4741",
@@ -2872,13 +3308,21 @@
         "產品"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2025",
-      "stage_deadline": null,
-      "final_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-03-18",
+        "end": null,
+        "time_zone": null
+      },
+      "final_deadline": {
+        "start": "2027-09-16",
+        "end": null,
+        "time_zone": null
+      },
       "link": "https://betterfutureawards.com/d100/programs.asp",
-      "fee": "已截止｜2026最終：EUR 540.60／一般設計提名；無額外得獎費，特殊類別另價"
+      "fee": "Launch：EUR 487.05／件（一般設計類）"
     },
     {
       "notion_id": "245dd57cbe61801ea8addbbae2d5b571",
@@ -2948,9 +3392,13 @@
       ],
       "year": "2026",
       "stage_deadline": null,
-      "final_deadline": null,
+      "final_deadline": {
+        "start": "2026-08-06",
+        "end": null,
+        "time_zone": null
+      },
       "link": "https://www.worldinteriorsnewsawards.com/-faqs",
-      "fee": "已截止｜2026 最終：GBP 585／件，另加VAT"
+      "fee": "已截止｜最終：GBP 585／件，另加 VAT"
     },
     {
       "notion_id": "245dd57cbe6180f1abf2decd3bd5e132",
@@ -3033,7 +3481,7 @@
       "status": [
         "已截止"
       ],
-      "year": "2026；下一屆未確認",
+      "year": "2026",
       "stage_deadline": null,
       "final_deadline": {
         "start": "2026-06-30",
@@ -3041,7 +3489,7 @@
         "time_zone": null
       },
       "link": "https://award.kidp.or.kr/GoodDesign/receipt_info.do",
-      "fee": "已截止｜2026 最終：實體 KRW 880,000／現場訪查1,320,000，含稅；二審簡報另770,000"
+      "fee": "已截止｜一般：實體評審 KRW 880,000／現場訪查 1,320,000，含稅"
     },
     {
       "notion_id": "245dd57cbe6180e28b49d5fdf63bcac4",
@@ -3056,13 +3504,21 @@
         "傳達"
       ],
       "status": [
-        "已截止"
+        "報名中"
       ],
-      "year": "2025",
-      "stage_deadline": null,
-      "final_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-02-04",
+        "end": null,
+        "time_zone": null
+      },
+      "final_deadline": {
+        "start": "2027-08-05",
+        "end": null,
+        "time_zone": null
+      },
       "link": "https://betterfutureawards.com/d100/programs.asp",
-      "fee": "已截止｜2026最終：EUR 540.60／一般設計提名；無額外得獎費，特殊類別另價"
+      "fee": "Launch：EUR 477.5／件（一般設計類）"
     },
     {
       "notion_id": "245dd57cbe61808083b0f377780bee77",
@@ -3085,7 +3541,7 @@
         "time_zone": null
       },
       "link": "https://dfaa.dfaawards.com/en/online_submission/",
-      "fee": "已截止｜2026 最終：HKD 2,200／件，限受邀參賽"
+      "fee": "已截止｜最終：HKD 2,200／件，限受邀參賽"
     },
     {
       "notion_id": "32edd57cbe6181d1aea7f61e37a10c33",
@@ -3113,15 +3569,28 @@
     }
   ],
   "data_issues": [
-    "德國標誌性設計獎 ICONIC Awards：沒有任何截止日",
     "日本KUKAN設計大獎：沒有任何截止日",
-    "英國Dezeen設計大獎：沒有任何截止日",
     "英國FX國際室內設計大獎：沒有任何截止日",
     "英國亞洲酒店設計大獎：沒有任何截止日",
     "英國國際房地產大獎：沒有任何截止日",
     "英國國際房地產大獎：狀態為報名中，但當前階段截止日空白",
+    "日本天空設計大獎：有 1 個待審核階段（天空設計大獎｜入圍費）",
+    "韓國亞洲設計大獎：有 1 個待審核階段（亞洲設計大獎｜入圍複審）",
+    "韓國好設計獎：有 1 個待審核階段（韓國 Good Design｜入圍複審（簡報））",
+    "韓國K-設計大獎：有 1 個待審核階段（K-Design｜入圍複審）",
+    "新加坡室內設計大獎：有 1 個待審核階段（SIDA｜早鳥）",
+    "英國國際房地產大獎：有 1 個待審核階段（IPA 亞太區｜報名中）",
+    "歐洲設計力國際大獎：有 4 個待審核階段（Design Skill Awards｜Extended、Design Skill Awards｜Advance、Design Skill Awards｜Standard、Design Skill Awards｜Early Bird）",
+    "美國SPARK星火設計大賽：有 3 個待審核階段（SPARK｜Standard、SPARK｜Early、SPARK｜入圍複審 Phase 2）",
+    "英國亞洲酒店設計大獎：有 2 個待審核階段（AHEAD Asia｜2026 最終（上一屆）、AHEAD Asia｜開放報名）",
+    "WAF世界建築節獎/INSIDE世界室內設計節獎：有 1 個待審核階段（WAF／INSIDE｜Late）",
+    "英國FX國際室內設計大獎：有 1 個待審核階段（FX｜報名）",
+    "英國倫敦傑出房地產大獎：有 1 個待審核階段（OPAL｜早鳥）",
+    "德國iF設計大獎：有 1 個待審核階段（iF｜入圍複審 Final Jury）",
+    "台灣室內設計大獎：有 1 個待審核階段（TID｜入圍複審）",
+    "日本優良設計獎：有 1 個待審核階段（Good Design Award｜入圍複審（二次審查））",
+    "日本KUKAN設計大獎：有 1 個待審核階段（KUKAN｜報名費付款期限）",
     "美國傑出工業設計獎：有 1 個待審核階段（IDEA｜Round 2）",
-    "英國倫敦國際獎（簡稱LIA）：有 2 個待審核階段（LIA｜第二階段早鳥、LIA｜第一階段早鳥）",
-    "義大利Rome Design Awards 羅馬設計獎：階段「順序」和截止日先後不一致（依截止日為 一般、最終、最終延長、Last Minute、早鳥、一般、最終、最終延長）"
+    "英國倫敦國際獎（簡稱LIA）：有 2 個待審核階段（LIA｜第二階段早鳥、LIA｜第一階段早鳥）"
   ]
 }
