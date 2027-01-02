@@ -1,5 +1,5 @@
 {
-  "synced_at": "2027-01-02T00:46:31+00:00",
+  "synced_at": "2027-01-02T07:48:00+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -552,7 +552,7 @@
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-05-07",
+        "start": "2027-03-12",
         "end": null,
         "time_zone": null
       },
@@ -662,7 +662,7 @@
         "time_zone": null
       },
       "link": "https://architectureprize.com/info/",
-      "fee": "Early：專業 USD 337.50（EUR 281，基價減 25%）；加類別再減 30%",
+      "fee": "Early：專業 USD 337.50（EUR 281）；加類別再減 30%",
       "logo": "logos/245dd57cbe6180489e8ce238225c7563.webp",
       "current_stage": {
         "name": "AMP｜Early",
@@ -674,7 +674,7 @@
           "end": null,
           "time_zone": null
         },
-        "fee": "專業 USD 337.50（EUR 281，基價減 25%）；加類別再減 30%",
+        "fee": "專業 USD 337.50（EUR 281）；加類別再減 30%",
         "season": "2027"
       }
     },
@@ -850,17 +850,17 @@
       ],
       "year": "第 106 屆（2027）",
       "stage_deadline": {
-        "start": "2027-01-23T07:59:00.000+00:00",
+        "start": "2027-01-22",
         "end": null,
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-03-06T07:59:00.000+00:00",
+        "start": "2027-03-05",
         "end": null,
         "time_zone": null
       },
       "link": "https://adcawards.org",
-      "fee": "Early：建築／室內：2–50 人 USD 200、51+ 人 350；品牌傳達：2–20 人 USD 200（系列 250）、21+ 人 350（系列 400）；刷卡另收 3%",
+      "fee": "Early：建築／室內／環境：自由工作者 USD 125、2–50 人 200、51+ 人 350；品牌傳達：自由工作者單件／系列 125、2–20 人單件 200／系列 250、21+ 人單件 350／系列 400；刷卡／Alipay／WeChat Pay 另3%，電匯 USD35",
       "logo": "logos/251dd57cbe61801bb443dcb27d0aec7d.svg",
       "current_stage": {
         "name": "ADC｜Early",
@@ -868,11 +868,11 @@
         "order": 1,
         "start": null,
         "deadline": {
-          "start": "2027-01-23T07:59:00.000+00:00",
+          "start": "2027-01-22",
           "end": null,
           "time_zone": null
         },
-        "fee": "建築／室內：2–50 人 USD 200、51+ 人 350；品牌傳達：2–20 人 USD 200（系列 250）、21+ 人 350（系列 400）；刷卡另收 3%",
+        "fee": "建築／室內／環境：自由工作者 USD 125、2–50 人 200、51+ 人 350；品牌傳達：自由工作者單件／系列 125、2–20 人單件 200／系列 250、21+ 人單件 350／系列 400；刷卡／Alipay／WeChat Pay 另3%，電匯 USD35",
         "season": "第 106 屆（2027）"
       }
     },
@@ -888,12 +888,12 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2027-02-13T07:59:00.000+00:00",
+        "start": "2027-02-12",
         "end": null,
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-02-19T07:59:00.000+00:00",
+        "start": "2027-02-18",
         "end": null,
         "time_zone": null
       },
@@ -910,7 +910,7 @@
           "time_zone": null
         },
         "deadline": {
-          "start": "2027-02-13T07:59:00.000+00:00",
+          "start": "2027-02-12",
           "end": null,
           "time_zone": null
         },
@@ -1051,12 +1051,12 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2027-02-23T04:59:00.000+00:00",
+        "start": "2027-02-22",
         "end": null,
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-02-23T04:59:00.000+00:00",
+        "start": "2027-02-22",
         "end": null,
         "time_zone": null
       },
@@ -1069,7 +1069,7 @@
         "order": 1,
         "start": null,
         "deadline": {
-          "start": "2027-02-23T04:59:00.000+00:00",
+          "start": "2027-02-22",
           "end": null,
           "time_zone": null
         },
@@ -1296,7 +1296,7 @@
         "time_zone": null
       },
       "link": "https://www.c2award.com/faqs/",
-      "fee": "早鳥：公司 EUR 225／自由工作者或≤4人 168.75／學生 60（基價 300／225／80 減 25%，依官網折扣計算）；加類別基價 200／150／50，官網未說明是否同享折扣",
+      "fee": "早鳥：公司 EUR 225／自由工作者或≤4人 168.75／學生 60（推算，實際以官方為準）",
       "logo": "logos/245dd57cbe618035a991cef8475b848e.webp",
       "current_stage": {
         "name": "C2A｜早鳥",
@@ -1308,7 +1308,7 @@
           "end": null,
           "time_zone": null
         },
-        "fee": "公司 EUR 225／自由工作者或≤4人 168.75／學生 60（基價 300／225／80 減 25%，依官網折扣計算）；加類別基價 200／150／50，官網未說明是否同享折扣",
+        "fee": "公司 EUR 225／自由工作者或≤4人 168.75／學生 60（推算，實際以官方為準）",
         "season": "2027"
       }
     },
@@ -1368,12 +1368,12 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2027-02-27T04:59:00.000+00:00",
+        "start": "2027-02-26",
         "end": null,
         "time_zone": null
       },
       "final_deadline": {
-        "start": "2027-02-27T04:59:00.000+00:00",
+        "start": "2027-02-26",
         "end": null,
         "time_zone": null
       },
@@ -1390,7 +1390,7 @@
           "time_zone": null
         },
         "deadline": {
-          "start": "2027-02-27T04:59:00.000+00:00",
+          "start": "2027-02-26",
           "end": null,
           "time_zone": null
         },
@@ -1445,7 +1445,7 @@
         "time_zone": null
       },
       "link": "https://dna.paris/information/",
-      "fee": "延長早鳥：建築／室內／景觀／產品 EUR 315；平面 90（基價減 10%）",
+      "fee": "延長早鳥：建築／室內／景觀／產品 EUR 315；平面 90（推算，實際以官方為準）",
       "logo": "logos/245dd57cbe6180ba8f5bcf02583d9eaf.webp",
       "current_stage": {
         "name": "DNA 巴黎｜延長早鳥",
@@ -1457,7 +1457,7 @@
           "end": null,
           "time_zone": null
         },
-        "fee": "建築／室內／景觀／產品 EUR 315；平面 90（基價減 10%）",
+        "fee": "建築／室內／景觀／產品 EUR 315；平面 90（推算，實際以官方為準）",
         "season": "2027"
       }
     },
@@ -1730,13 +1730,13 @@
         "室內/建築"
       ],
       "status": [
-        "已截止"
+        "即將開放"
       ],
-      "year": "2026",
+      "year": "2027",
       "stage_deadline": null,
       "final_deadline": null,
       "link": "https://www.aheadawards.com/",
-      "fee": "已截止｜2026最終：GBP 375／件／類別",
+      "fee": "即將開放｜2027/1/20 開放；價目待公布",
       "logo": "logos/245dd57cbe61809b8b72ef0cd6a25d37.webp",
       "current_stage": null
     },
@@ -1849,7 +1849,7 @@
         "time_zone": null
       },
       "link": "https://www.productdesignaward.eu/prize/",
-      "fee": "延長早鳥：專業 EUR 340（基價 400 減 15%）",
+      "fee": "延長早鳥：專業 EUR 340（推算，實際以官方為準）",
       "logo": "logos/245dd57cbe618001b645ffd274269a8b.webp",
       "current_stage": {
         "name": "歐洲產品設計獎｜延長早鳥",
@@ -1861,7 +1861,7 @@
           "end": null,
           "time_zone": null
         },
-        "fee": "專業 EUR 340（基價 400 減 15%）",
+        "fee": "專業 EUR 340（推算，實際以官方為準）",
         "season": "2027"
       }
     },
@@ -1991,7 +1991,7 @@
         "time_zone": null
       },
       "link": "https://livawards.com/faqs/",
-      "fee": "已截止｜Final：專業 CHF 264（基價 240 加 10%，含 VAT）",
+      "fee": "已截止｜Final：專業 CHF 264，含 VAT（推算，實際以官方為準）",
       "logo": "logos/245dd57cbe61800e9ea8fbe8ae81dfcd.webp",
       "current_stage": {
         "name": "LIV｜Final",
@@ -2003,7 +2003,7 @@
           "end": null,
           "time_zone": null
         },
-        "fee": "專業 CHF 264（基價 240 加 10%，含 VAT）",
+        "fee": "專業 CHF 264，含 VAT（推算，實際以官方為準）",
         "season": "2026"
       }
     },
@@ -2983,13 +2983,17 @@
         "包裝"
       ],
       "status": [
-        "已截止"
+        "即將開放"
       ],
-      "year": "2026；下一屆未確認",
-      "stage_deadline": null,
+      "year": "2027",
+      "stage_deadline": {
+        "start": "2027-04-30",
+        "end": null,
+        "time_zone": null
+      },
       "final_deadline": null,
       "link": "https://www.liaawards.com",
-      "fee": "已截止｜2026 最終：設計單件 USD 625／系列725；包裝500；數位900；平面單件800／系列900；信用卡另4%／電匯25"
+      "fee": "即將開放｜早鳥25%折扣；2027基價待公布"
     },
     {
       "notion_id": "250dd57cbe6180e282ffc1a14939b611",
@@ -3105,7 +3109,7 @@
         "time_zone": null
       },
       "link": "https://www.wonderglobalawards.com/aboutus",
-      "fee": "最終延長：首件公司/代理 USD 207；自由設計師 103.5；學生 80.5"
+      "fee": "最終延長：首件公司/代理 USD 207；自由設計師 103.5；學生 80.5（推算，實際以官方為準）"
     }
   ],
   "data_issues": [
@@ -3116,6 +3120,7 @@
     "英國亞洲酒店設計大獎：沒有任何截止日",
     "英國國際房地產大獎：沒有任何截止日",
     "英國國際房地產大獎：狀態為報名中，但當前階段截止日空白",
+    "美國傑出工業設計獎：有 1 個待審核階段（IDEA｜Round 2）",
     "英國倫敦國際獎（簡稱LIA）：有 2 個待審核階段（LIA｜第二階段早鳥、LIA｜第一階段早鳥）",
     "義大利Rome Design Awards 羅馬設計獎：階段「順序」和截止日先後不一致（依截止日為 一般、最終、最終延長、Last Minute、早鳥、一般、最終、最終延長）"
   ]
