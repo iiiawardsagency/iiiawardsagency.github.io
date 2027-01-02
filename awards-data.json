@@ -1,5 +1,5 @@
 {
-  "synced_at": "2027-01-01T18:55:33+00:00",
+  "synced_at": "2027-01-02T00:46:31+00:00",
   "notion_valid_records": 100,
   "notion_blank_name_records": 1,
   "card_count": 70,
@@ -1901,7 +1901,7 @@
       ],
       "year": "2027",
       "stage_deadline": {
-        "start": "2027-01-01T21:00:00.000+00:00",
+        "start": "2027-02-01T21:00:00.000+00:00",
         "end": null,
         "time_zone": null
       },
@@ -1911,19 +1911,19 @@
         "time_zone": null
       },
       "link": "https://www.archdesignaward.com/registration",
-      "fee": "Standard：EUR 300／設計",
+      "fee": "Late：EUR 400／設計",
       "logo": "logos/245dd57cbe6180cfb6e2f1141c7f8c6e.webp",
       "current_stage": {
-        "name": "Arch Design｜Standard",
-        "type": "一般",
-        "order": 1,
+        "name": "Arch Design｜Late",
+        "type": "延長",
+        "order": 2,
         "start": null,
         "deadline": {
-          "start": "2027-01-01T21:00:00.000+00:00",
+          "start": "2027-02-01T21:00:00.000+00:00",
           "end": null,
           "time_zone": null
         },
-        "fee": "EUR 300／設計",
+        "fee": "EUR 400／設計",
         "season": "2027"
       }
     },
